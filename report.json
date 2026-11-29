@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:53:58.519816+00:00",
+  "generated_at": "2026-11-29T03:18:42.336044+00:00",
   "mode": "live",
   "status": "watch_only",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16354,
-      "source_time": "2026-11-28T18:22:03+00:00",
-      "fetched_at": "2026-11-28T21:53:58.519816+00:00",
-      "sha256": "e670ac76cdbe34dc6a1117f39912bdc02189bfdb1842e57e1069674c546ab429",
-      "age_hours": 3.53,
+      "row_count": 16373,
+      "source_time": "2026-11-29T00:22:01+00:00",
+      "fetched_at": "2026-11-29T03:18:42.336044+00:00",
+      "sha256": "20e8f03e37230039b5752b2eeb8445bfcb62bde91a5add29ff1ac10074a0e147",
+      "age_hours": 2.94,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10710,
-      "source_time": "2026-11-28T19:22:50+00:00",
-      "fetched_at": "2026-11-28T21:53:58.519816+00:00",
-      "sha256": "02c18aed2b505ac8f1327f14cbaa3a46331b06f032584fe36e8754aee850a2ef",
-      "age_hours": 2.52,
+      "row_count": 10709,
+      "source_time": "2026-11-28T22:22:52+00:00",
+      "fetched_at": "2026-11-29T03:18:42.336044+00:00",
+      "sha256": "e273f3ab7d0ce66a2116c011a117cf05873ae3f9ce69228b13314634d95a8a29",
+      "age_hours": 4.93,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 169,
@@ -62,9 +62,9 @@
       ],
       "row_count": 29654,
       "source_time": "2026-11-28T08:20:30+00:00",
-      "fetched_at": "2026-11-28T21:53:58.519816+00:00",
+      "fetched_at": "2026-11-29T03:18:42.336044+00:00",
       "sha256": "9560a47bd51e706f7a7cf2cef9326f9901922d28fe726fbcda933ac4e9adb80f",
-      "age_hours": 13.56,
+      "age_hours": 18.97,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 282,
@@ -73,11 +73,59 @@
   ],
   "watchlist": [
     {
+      "item_id": 240960,
+      "name": "Sin'dorei Enchanter's Crystal",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-29T00:22:01+00:00",
+      "regional_source_time": "2026-11-28T08:20:30+00:00",
+      "observed_buy_copper": 4500000,
+      "research_max_buy_copper": 5338744,
+      "conservative_resale_copper": 6754204,
+      "projected_profit_copper": 1906493,
+      "return_bps": 4236,
+      "regional_sale_rate": "0.111",
+      "regional_sold_per_day": "1.221",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 239636,
+      "name": "Elegant Artisan's Cooking Hat",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-29T00:22:01+00:00",
+      "regional_source_time": "2026-11-28T08:20:30+00:00",
+      "observed_buy_copper": 5000000,
+      "research_max_buy_copper": 5678705,
+      "conservative_resale_copper": 7183629,
+      "projected_profit_copper": 1814447,
+      "return_bps": 3628,
+      "regional_sale_rate": "0.15",
+      "regional_sold_per_day": "1.35",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
       "item_id": 258925,
       "name": "Tarnished Dawnlit Corsair's Spaulders",
       "scope": "realm",
       "market": "Proudmoore-US items",
-      "source_time": "2026-11-28T18:22:03+00:00",
+      "source_time": "2026-11-29T00:22:01+00:00",
       "regional_source_time": "2026-11-28T08:20:30+00:00",
       "observed_buy_copper": 941200,
       "research_max_buy_copper": 2122020,
@@ -97,19 +145,19 @@
       ]
     },
     {
-      "item_id": 240960,
-      "name": "Sin'dorei Enchanter's Crystal",
+      "item_id": 239639,
+      "name": "Elegant Artisan's Herbalism Hat",
       "scope": "realm",
       "market": "Proudmoore-US items",
-      "source_time": "2026-11-28T18:22:03+00:00",
+      "source_time": "2026-11-29T00:22:01+00:00",
       "regional_source_time": "2026-11-28T08:20:30+00:00",
-      "observed_buy_copper": 5000000,
-      "research_max_buy_copper": 5477905,
-      "conservative_resale_copper": 6929987,
-      "projected_profit_copper": 1573487,
-      "return_bps": 3146,
-      "regional_sale_rate": "0.111",
-      "regional_sold_per_day": "1.221",
+      "observed_buy_copper": 750000,
+      "research_max_buy_copper": 1297767,
+      "conservative_resale_copper": 1649812,
+      "projected_profit_copper": 807321,
+      "return_bps": 10764,
+      "regional_sale_rate": "0.193",
+      "regional_sold_per_day": "1.93",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -118,52 +166,6 @@
         "Regional demand estimate; Proudmoore sell-through unproven",
         "7\u201314 day market validation not completed",
         "Base item CSV does not verify equipment or other item variants"
-      ]
-    },
-    {
-      "item_id": 244633,
-      "name": "Infused Scalewoven Hide",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-11-28T19:22:50+00:00",
-      "regional_source_time": "2026-11-28T08:20:30+00:00",
-      "observed_buy_copper": 5000000,
-      "research_max_buy_copper": 5079190,
-      "conservative_resale_copper": 6426347,
-      "projected_profit_copper": 1095029,
-      "return_bps": 2190,
-      "regional_sale_rate": "0.177",
-      "regional_sold_per_day": "84.96",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 170554,
-      "name": "Vigil's Torch",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-11-28T19:22:50+00:00",
-      "regional_source_time": "2026-11-28T08:20:30+00:00",
-      "observed_buy_copper": 40000,
-      "research_max_buy_copper": 55791,
-      "conservative_resale_copper": 81000,
-      "projected_profit_copper": 26950,
-      "return_bps": 6737,
-      "regional_sale_rate": "0.413",
-      "regional_sold_per_day": "6979.7",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
       ]
     }
   ],
@@ -190,32 +192,65 @@
     "filtered_out": {
       "unnamed_item": 263,
       "no_regional_match": 4,
-      "weak_demand": 23812,
-      "missing_prices": 8,
-      "over_unit_cap": 58,
-      "insufficient_return": 2915
+      "weak_demand": 23830,
+      "missing_prices": 7,
+      "over_unit_cap": 56,
+      "insufficient_return": 2918
     },
     "matching_candidates_before_limit": 4
   },
   "history": {
     "new_scans": 2,
-    "retained_scans": 193,
-    "retained_observations": 1499,
+    "retained_scans": 195,
+    "retained_observations": 1503,
     "first_observation": "2026-10-31T11:32:23+00:00",
-    "last_observation": "2026-11-28T19:22:50+00:00",
+    "last_observation": "2026-11-29T00:22:01+00:00",
     "coverage": "Shortlisted observations only; not complete market or sales history"
   },
   "enrichment": {
-    "generated_at": "2026-11-28T21:53:59.894231+00:00",
+    "generated_at": "2026-11-29T03:18:44.043831+00:00",
     "commodity_details": [],
     "vendor_candidates": [
       {
-        "item_id": 152496,
-        "name": "Demitri's Draught of Deception",
-        "reference_vendor_copper": 2500,
-        "snapshot_buy_copper": 1900,
-        "spread_per_unit_copper": 600,
-        "source_time": "2026-11-28T19:22:50+00:00",
+        "item_id": 260616,
+        "name": "Soft Marine Fungi",
+        "reference_vendor_copper": 252514,
+        "snapshot_buy_copper": 200000,
+        "spread_per_unit_copper": 52514,
+        "source_time": "2026-11-28T22:22:52+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 36921,
+        "name": "Autumn's Glow",
+        "reference_vendor_copper": 30000,
+        "snapshot_buy_copper": 20800,
+        "spread_per_unit_copper": 9200,
+        "source_time": "2026-11-28T22:22:52+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 132223,
+        "name": "Elemental Droplet",
+        "reference_vendor_copper": 26442,
+        "snapshot_buy_copper": 20000,
+        "spread_per_unit_copper": 6442,
+        "source_time": "2026-11-28T22:22:52+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 23572,
+        "name": "Primal Nether",
+        "reference_vendor_copper": 16000,
+        "snapshot_buy_copper": 12500,
+        "spread_per_unit_copper": 3500,
+        "source_time": "2026-11-28T22:22:52+00:00",
         "build": "12.1.5.70961",
         "status": "reference_only",
         "recommended_quantity": 0
@@ -223,15 +258,19 @@
     ],
     "errors": [
       {
-        "source": "AHledger item 152496",
+        "source": "AHledger item 260616",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 244633",
+        "source": "AHledger item 36921",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 170554",
+        "source": "AHledger item 132223",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 23572",
         "message": "HTTP Error 404: Not Found"
       }
     ],
@@ -239,9 +278,9 @@
       "status": "fresh",
       "region": "us",
       "game": "retail",
-      "price_copper": 3211510000,
-      "observed_at": "2026-11-28T21:43:30+00:00",
-      "fetched_at": "2026-11-28T21:53:59.894231+00:00",
+      "price_copper": 3435600000,
+      "observed_at": "2026-11-29T03:03:30+00:00",
+      "fetched_at": "2026-11-29T03:18:44.043831+00:00",
       "source": "wowtoken.app",
       "source_url": "https://data.wowtoken.app/v2/current/retail.json"
     },
@@ -252,17 +291,17 @@
       "catalog_rows": 175791,
       "stable_stackable_rows": 24706,
       "source": "Wago client DB2",
-      "matched_commodities": 10624,
-      "positive_vendor_references": 10305,
-      "commodity_count": 10710,
-      "commodity_scan_at": "2026-11-28T19:22:50+00:00",
+      "matched_commodities": 10623,
+      "positive_vendor_references": 10304,
+      "commodity_count": 10709,
+      "commodity_scan_at": "2026-11-28T22:22:52+00:00",
       "status": "reference_only",
       "live_vendor_verified": false,
-      "below_reference_count": 1
+      "below_reference_count": 4
     },
     "status": "partial",
     "daily_brief": {
-      "generated_at": "2026-11-28T21:53:59.894231+00:00",
+      "generated_at": "2026-11-29T03:18:44.043831+00:00",
       "time_limit_minutes": 15,
       "session_cap_copper": 10000000,
       "status": "skip",
@@ -275,7 +314,7 @@
       "reason": "No current, corroborated vendor-reference lot fits the limits"
     },
     "trading_plan": {
-      "generated_at": "2026-11-28T21:53:59.894231+00:00",
+      "generated_at": "2026-11-29T03:18:44.043831+00:00",
       "policy": {
         "bankroll_copper": 2000000000,
         "reserve_copper": 400000000,
@@ -298,7 +337,7 @@
         "provider": "r/woweconomy",
         "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
         "status": "unavailable",
-        "fetched_at": "2026-11-28T21:53:59.894231+00:00",
+        "fetched_at": "2026-11-29T03:18:44.043831+00:00",
         "entries": [],
         "message": "HTTP Error 404: Not Found"
       },
@@ -306,7 +345,7 @@
         "provider": "TSM Blog",
         "source_url": "https://blog.tradeskillmaster.com/feed/",
         "status": "unavailable",
-        "fetched_at": "2026-11-28T21:53:59.894231+00:00",
+        "fetched_at": "2026-11-29T03:18:44.043831+00:00",
         "entries": [],
         "message": "HTTP Error 403: Forbidden"
       }
