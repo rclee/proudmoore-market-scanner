@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:39:26.241791+00:00",
+  "generated_at": "2026-11-29T20:56:35.077274+00:00",
   "mode": "live",
   "status": "unavailable",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16363,
-      "source_time": "2026-11-29T09:22:08+00:00",
-      "fetched_at": "2026-11-29T12:39:26.241791+00:00",
-      "sha256": "9bf337736e1029c0ebea590ce430a7634123064f84b2dec5e28e552eed6f18d3",
-      "age_hours": 3.29,
+      "row_count": 16324,
+      "source_time": "2026-11-29T18:22:02+00:00",
+      "fetched_at": "2026-11-29T20:56:35.077274+00:00",
+      "sha256": "410ce58f1e5b03cf6621243e1fa0b692989a5df6d1248ab7ad1b95368c510e2c",
+      "age_hours": 2.58,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10714,
-      "source_time": "2026-11-29T10:22:55+00:00",
-      "fetched_at": "2026-11-29T12:39:26.241791+00:00",
-      "sha256": "8ef5c2e5ff2cc3561ff3303658aafd4408e378c1c9b487fe2fb2abca950b79f2",
-      "age_hours": 2.28,
+      "row_count": 10718,
+      "source_time": "2026-11-29T16:22:54+00:00",
+      "fetched_at": "2026-11-29T20:56:35.077274+00:00",
+      "sha256": "71ff0a10a197ff0f7422edbd029cdd89ae41e95cc14761a7cf89fc3a097806aa",
+      "age_hours": 4.56,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 169,
@@ -62,9 +62,9 @@
       ],
       "row_count": 29656,
       "source_time": "2026-11-28T08:20:30+00:00",
-      "fetched_at": "2026-11-29T12:39:26.241791+00:00",
+      "fetched_at": "2026-11-29T20:56:35.077274+00:00",
       "sha256": "ba3d964536f20f40369bce97c0a4d11483c2e3b347daf34325ae3d1fd798557b",
-      "age_hours": 28.32,
+      "age_hours": 36.6,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 282,
@@ -94,11 +94,11 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 263,
-      "no_regional_match": 1,
-      "weak_demand": 23803,
-      "missing_prices": 2,
-      "over_unit_cap": 58,
-      "insufficient_return": 2943
+      "no_regional_match": 7,
+      "weak_demand": 23762,
+      "missing_prices": 4,
+      "over_unit_cap": 54,
+      "insufficient_return": 2945
     },
     "matching_candidates_before_limit": 7
   },
