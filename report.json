@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:58:00.651028+00:00",
+  "generated_at": "2026-11-30T14:31:02.954197+00:00",
   "mode": "live",
-  "status": "unavailable",
+  "status": "watch_only",
   "feeds": [
     {
       "scope": "realm",
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16313,
-      "source_time": "2026-11-30T00:22:02+00:00",
-      "fetched_at": "2026-11-30T02:58:00.651028+00:00",
-      "sha256": "a1b7b5aa9e9da4fa77b5700305f9ca531d50a98b006387939fac2d3c4a9adb58",
-      "age_hours": 2.6,
+      "row_count": 16351,
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "fetched_at": "2026-11-30T14:31:02.954197+00:00",
+      "sha256": "8ea7c51718831c177007be5f7d7ca6d256bfa3b665fc9c5c6191c8c802e2ca42",
+      "age_hours": 5.15,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10721,
-      "source_time": "2026-11-29T22:22:54+00:00",
-      "fetched_at": "2026-11-30T02:58:00.651028+00:00",
-      "sha256": "112d98acc9db7652d6e11e6201a158b9e1feeaf5c5c804863cbdacc5ee83dde2",
-      "age_hours": 4.59,
+      "row_count": 10714,
+      "source_time": "2026-11-30T10:22:54+00:00",
+      "fetched_at": "2026-11-30T14:31:02.954197+00:00",
+      "sha256": "de1dd0cac14c12c9952886447e33da8026b18bf734e2a9764956bd1f5f24f47f",
+      "age_hours": 4.14,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 168,
@@ -60,18 +60,232 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29656,
-      "source_time": "2026-11-28T08:20:30+00:00",
-      "fetched_at": "2026-11-30T02:58:00.651028+00:00",
-      "sha256": "ba3d964536f20f40369bce97c0a4d11483c2e3b347daf34325ae3d1fd798557b",
-      "age_hours": 42.63,
+      "row_count": 29653,
+      "source_time": "2026-11-30T08:39:17+00:00",
+      "fetched_at": "2026-11-30T14:31:02.954197+00:00",
+      "sha256": "d9c12c8986bf2f1eea7b38f7e3b1608566e3539ee1075c119dbe32d315b0c764",
+      "age_hours": 5.86,
       "fresh": true,
       "demand_fields_present": true,
-      "unnamed_rows": 282,
-      "positive_demand_rows": 19137
+      "unnamed_rows": 281,
+      "positive_demand_rows": 19192
     }
   ],
-  "watchlist": [],
+  "watchlist": [
+    {
+      "item_id": 239636,
+      "name": "Elegant Artisan's Cooking Hat",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 3500000,
+      "research_max_buy_copper": 5313777,
+      "conservative_resale_copper": 6722667,
+      "projected_profit_copper": 2876533,
+      "return_bps": 8218,
+      "regional_sale_rate": "0.145",
+      "regional_sold_per_day": "1.45",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 240960,
+      "name": "Sin'dorei Enchanter's Crystal",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 4500000,
+      "research_max_buy_copper": 5586463,
+      "conservative_resale_copper": 7067112,
+      "projected_profit_copper": 2203756,
+      "return_bps": 4897,
+      "regional_sale_rate": "0.106",
+      "regional_sold_per_day": "1.378",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 244621,
+      "name": "Sin'dorei Herbalist's Backpack",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 4599900,
+      "research_max_buy_copper": 4627547,
+      "conservative_resale_copper": 5855850,
+      "projected_profit_copper": 953157,
+      "return_bps": 2072,
+      "regional_sale_rate": "0.109",
+      "regional_sold_per_day": "1.09",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 239639,
+      "name": "Elegant Artisan's Herbalism Hat",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 1200000,
+      "research_max_buy_copper": 1674443,
+      "conservative_resale_copper": 2125613,
+      "projected_profit_copper": 809332,
+      "return_bps": 6744,
+      "regional_sale_rate": "0.188",
+      "regional_sold_per_day": "2.068",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 114821,
+      "name": "Hexweave Bag",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 1990000,
+      "research_max_buy_copper": 2008041,
+      "conservative_resale_copper": 2547000,
+      "projected_profit_copper": 419650,
+      "return_bps": 2108,
+      "regional_sale_rate": "0.139",
+      "regional_sold_per_day": "1.529",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 194017,
+      "name": "Wildercloth Bag",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-11-30T09:22:02+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 800100,
+      "research_max_buy_copper": 811041,
+      "conservative_resale_copper": 1035000,
+      "projected_profit_copper": 173150,
+      "return_bps": 2164,
+      "regional_sale_rate": "0.288",
+      "regional_sold_per_day": "9.792",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 242723,
+      "name": "Sanguine Garnet",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-11-30T10:22:54+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 397500,
+      "research_max_buy_copper": 429887,
+      "conservative_resale_copper": 553543,
+      "projected_profit_copper": 118365,
+      "return_bps": 2977,
+      "regional_sale_rate": "0.178",
+      "regional_sold_per_day": "683.698",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 244645,
+      "name": "Thalassian Scout Armor Kit",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-11-30T10:22:54+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 59900,
+      "research_max_buy_copper": 134095,
+      "conservative_resale_copper": 179910,
+      "projected_profit_copper": 101014,
+      "return_bps": 16863,
+      "regional_sale_rate": "0.202",
+      "regional_sold_per_day": "67.872",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 52982,
+      "name": "Deepsea Scale",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-11-30T10:22:54+00:00",
+      "regional_source_time": "2026-11-30T08:39:17+00:00",
+      "observed_buy_copper": 34800,
+      "research_max_buy_copper": 39650,
+      "conservative_resale_copper": 60611,
+      "projected_profit_copper": 12780,
+      "return_bps": 3672,
+      "regional_sale_rate": "0.101",
+      "regional_sold_per_day": "349.662",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    }
+  ],
   "actionable_buy_count": 0,
   "config": {
     "region": "us",
@@ -94,13 +308,221 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 262,
-      "no_regional_match": 18,
-      "weak_demand": 23744,
-      "missing_prices": 4,
-      "over_unit_cap": 51,
-      "insufficient_return": 2947
+      "no_regional_match": 2,
+      "weak_demand": 23811,
+      "missing_prices": 3,
+      "over_unit_cap": 54,
+      "insufficient_return": 2924
     },
-    "matching_candidates_before_limit": 8
+    "matching_candidates_before_limit": 9
   },
-  "error": "Changed contents for existing region scan timestamp"
+  "history": {
+    "new_scans": 3,
+    "retained_scans": 198,
+    "retained_observations": 1512,
+    "first_observation": "2026-10-31T11:32:23+00:00",
+    "last_observation": "2026-11-30T10:22:54+00:00",
+    "coverage": "Shortlisted observations only; not complete market or sales history"
+  },
+  "enrichment": {
+    "generated_at": "2026-11-30T14:31:04.179193+00:00",
+    "commodity_details": [],
+    "vendor_candidates": [
+      {
+        "item_id": 244004,
+        "name": "Enchant Helm - Rune of Avoidance",
+        "reference_vendor_copper": 50000,
+        "snapshot_buy_copper": 40000,
+        "spread_per_unit_copper": 10000,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 25650,
+        "name": "Knothide Armor Kit",
+        "reference_vendor_copper": 7500,
+        "snapshot_buy_copper": 4900,
+        "spread_per_unit_copper": 2600,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 33459,
+        "name": "Scroll of Protection VI",
+        "reference_vendor_copper": 247,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 147,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 37097,
+        "name": "Scroll of Versatility VII",
+        "reference_vendor_copper": 247,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 147,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 43467,
+        "name": "Scroll of Protection VII",
+        "reference_vendor_copper": 247,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 147,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 33462,
+        "name": "Scroll of Strength VI",
+        "reference_vendor_copper": 225,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 125,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 33457,
+        "name": "Scroll of Agility VI",
+        "reference_vendor_copper": 225,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 125,
+        "source_time": "2026-11-30T10:22:54+00:00",
+        "build": "12.1.5.70961",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      }
+    ],
+    "errors": [
+      {
+        "source": "AHledger item 244004",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 25650",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 33459",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 37097",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 43467",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 33462",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 33457",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 242723",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 244645",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 52982",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "token": {
+      "status": "fresh",
+      "region": "us",
+      "game": "retail",
+      "price_copper": 3497540000,
+      "observed_at": "2026-11-30T14:23:30+00:00",
+      "fetched_at": "2026-11-30T14:31:04.179193+00:00",
+      "source": "wowtoken.app",
+      "source_url": "https://data.wowtoken.app/v2/current/retail.json"
+    },
+    "vendor_catalog": {
+      "build": "12.1.5.70961",
+      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.5.70961",
+      "fetched_at": "2026-11-30T14:31:04.179193+00:00",
+      "catalog_rows": 175791,
+      "stable_stackable_rows": 24706,
+      "source": "Wago client DB2",
+      "matched_commodities": 10629,
+      "positive_vendor_references": 10310,
+      "commodity_count": 10714,
+      "commodity_scan_at": "2026-11-30T10:22:54+00:00",
+      "status": "reference_only",
+      "live_vendor_verified": false,
+      "below_reference_count": 7
+    },
+    "status": "partial",
+    "daily_brief": {
+      "generated_at": "2026-11-30T14:31:04.179193+00:00",
+      "time_limit_minutes": 15,
+      "session_cap_copper": 10000000,
+      "status": "skip",
+      "tasks": [],
+      "instructions": [
+        "Collect mail from your own completed sales.",
+        "Make no new purchases: no corroborated lot passed today's checks.",
+        "Log off; there is no reason to spend the full 15 minutes."
+      ],
+      "reason": "No current, corroborated vendor-reference lot fits the limits"
+    },
+    "trading_plan": {
+      "generated_at": "2026-11-30T14:31:04.179193+00:00",
+      "policy": {
+        "bankroll_copper": 2000000000,
+        "reserve_copper": 400000000,
+        "session_cap_copper": 400000000,
+        "position_cap_copper": 200000000,
+        "horizon_days": 7,
+        "maximum_hold_hours": 48,
+        "posting_duration_hours": 12,
+        "minimum_lot_profit_copper": 1000000,
+        "maximum_tasks": 3,
+        "auction_cut_bps": 500,
+        "deposit_allowance_unit_copper": 10000
+      },
+      "quote_checks": [],
+      "status": "data_required",
+      "reason": "Collect starting cash/inventory and live whole-lot quotes before buying"
+    },
+    "community": [
+      {
+        "provider": "r/woweconomy",
+        "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
+        "status": "unavailable",
+        "fetched_at": "2026-11-30T14:31:04.179193+00:00",
+        "entries": [],
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "provider": "TSM Blog",
+        "source_url": "https://blog.tradeskillmaster.com/feed/",
+        "status": "unavailable",
+        "fetched_at": "2026-11-30T14:31:04.179193+00:00",
+        "entries": [],
+        "message": "HTTP Error 403: Forbidden"
+      }
+    ]
+  }
 }
