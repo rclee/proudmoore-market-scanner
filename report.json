@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T21:50:58.467867+00:00",
+  "generated_at": "2026-12-04T11:17:49.795258+00:00",
   "mode": "live",
-  "status": "watch_only",
+  "status": "unavailable",
   "feeds": [
     {
       "scope": "realm",
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16347,
-      "source_time": "2026-12-03T18:15:04+00:00",
-      "fetched_at": "2026-12-03T21:50:58.467867+00:00",
-      "sha256": "a232f7c4b3597fcdea2a1f8fd08504fe876dbc238e919b46c807c8770f4ed8c4",
-      "age_hours": 3.6,
+      "row_count": 16312,
+      "source_time": "2026-12-04T06:15:00+00:00",
+      "fetched_at": "2026-12-04T11:17:49.795258+00:00",
+      "sha256": "17c30646b237e77c09c6b904845f706a230d652b9f990a5fbed19938d9d87af4",
+      "age_hours": 5.05,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -38,10 +38,10 @@
         "updatedAt"
       ],
       "row_count": 10668,
-      "source_time": "2026-12-03T19:15:02+00:00",
-      "fetched_at": "2026-12-03T21:50:58.467867+00:00",
-      "sha256": "e3f9353b174e06ff3a9a0bd97dcc311ee772a11e1376128159bdee8b30a9627e",
-      "age_hours": 2.6,
+      "source_time": "2026-12-04T07:15:00+00:00",
+      "fetched_at": "2026-12-04T11:17:49.795258+00:00",
+      "sha256": "180953850209911e7fb2dc35169af8942333aec4f7f09621a06f405704f2e03a",
+      "age_hours": 4.05,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 167,
@@ -60,160 +60,18 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29608,
+      "row_count": 29599,
       "source_time": "2026-12-03T08:17:34+00:00",
-      "fetched_at": "2026-12-03T21:50:58.467867+00:00",
-      "sha256": "0c2976e731b6d2ddd61efeb51be077900741687167fc715e044b96482cec43a6",
-      "age_hours": 13.56,
+      "fetched_at": "2026-12-04T11:17:49.795258+00:00",
+      "sha256": "f0c37f407b7783ce99883f6c34d09106ce693c7e0d8ab0e10fc551d02424ee93",
+      "age_hours": 27.0,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 280,
-      "positive_demand_rows": 15843
+      "positive_demand_rows": 17410
     }
   ],
-  "watchlist": [
-    {
-      "item_id": 258908,
-      "name": "Tarnished Dawnlit Band",
-      "scope": "realm",
-      "market": "Proudmoore-US items",
-      "source_time": "2026-12-03T18:15:04+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 2000000,
-      "research_max_buy_copper": 6083541,
-      "conservative_resale_copper": 7695000,
-      "projected_profit_copper": 5300250,
-      "return_bps": 26501,
-      "regional_sale_rate": "0.106",
-      "regional_sold_per_day": "1.59",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed",
-        "Base item CSV does not verify equipment or other item variants"
-      ]
-    },
-    {
-      "item_id": 239639,
-      "name": "Elegant Artisan's Herbalism Hat",
-      "scope": "realm",
-      "market": "Proudmoore-US items",
-      "source_time": "2026-12-03T18:15:04+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 1200500,
-      "research_max_buy_copper": 1828566,
-      "conservative_resale_copper": 2320295,
-      "projected_profit_copper": 993780,
-      "return_bps": 8278,
-      "regional_sale_rate": "0.161",
-      "regional_sold_per_day": "1.127",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed",
-        "Base item CSV does not verify equipment or other item variants"
-      ]
-    },
-    {
-      "item_id": 258909,
-      "name": "Tarnished Dawnlit Signet",
-      "scope": "realm",
-      "market": "Proudmoore-US items",
-      "source_time": "2026-12-03T18:15:04+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 2500000,
-      "research_max_buy_copper": 2537665,
-      "conservative_resale_copper": 3215999,
-      "projected_profit_copper": 545199,
-      "return_bps": 2180,
-      "regional_sale_rate": "0.105",
-      "regional_sold_per_day": "1.575",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed",
-        "Base item CSV does not verify equipment or other item variants"
-      ]
-    },
-    {
-      "item_id": 191476,
-      "name": "Draconic Vial",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-03T19:15:02+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 87700,
-      "research_max_buy_copper": 160885,
-      "conservative_resale_copper": 213750,
-      "projected_profit_copper": 105362,
-      "return_bps": 12013,
-      "regional_sale_rate": "0.209",
-      "regional_sold_per_day": "339.416",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 6889,
-      "name": "Small Egg",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-03T19:15:02+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 13300,
-      "research_max_buy_copper": 44191,
-      "conservative_resale_copper": 66348,
-      "projected_profit_copper": 39730,
-      "return_bps": 29872,
-      "regional_sale_rate": "0.28",
-      "regional_sold_per_day": "58641.24",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 201406,
-      "name": "Glowing Titan Orb",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-03T19:15:02+00:00",
-      "regional_source_time": "2026-12-03T08:17:34+00:00",
-      "observed_buy_copper": 24500,
-      "research_max_buy_copper": 31440,
-      "conservative_resale_copper": 50240,
-      "projected_profit_copper": 13228,
-      "return_bps": 5399,
-      "regional_sale_rate": "0.196",
-      "regional_sold_per_day": "190.904",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    }
-  ],
+  "watchlist": [],
   "actionable_buy_count": 0,
   "config": {
     "region": "us",
@@ -236,146 +94,13 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 261,
-      "no_regional_match": 3,
-      "weak_demand": 23886,
-      "missing_prices": 1,
-      "over_unit_cap": 59,
-      "insufficient_return": 2799
+      "no_regional_match": 1,
+      "weak_demand": 23840,
+      "missing_prices": 0,
+      "over_unit_cap": 71,
+      "insufficient_return": 2806
     },
-    "matching_candidates_before_limit": 6
+    "matching_candidates_before_limit": 1
   },
-  "history": {
-    "new_scans": 3,
-    "retained_scans": 209,
-    "retained_observations": 1528,
-    "first_observation": "2026-10-31T11:32:23+00:00",
-    "last_observation": "2026-12-03T19:15:02+00:00",
-    "coverage": "Shortlisted observations only; not complete market or sales history"
-  },
-  "enrichment": {
-    "generated_at": "2026-12-03T21:51:00.097442+00:00",
-    "commodity_details": [],
-    "vendor_candidates": [
-      {
-        "item_id": 7075,
-        "name": "Core of Earth",
-        "reference_vendor_copper": 400,
-        "snapshot_buy_copper": 300,
-        "spread_per_unit_copper": 100,
-        "source_time": "2026-12-03T19:15:02+00:00",
-        "build": "12.1.7.71263",
-        "status": "reference_only",
-        "recommended_quantity": 0
-      },
-      {
-        "item_id": 8952,
-        "name": "Roasted Quail",
-        "reference_vendor_copper": 200,
-        "snapshot_buy_copper": 100,
-        "spread_per_unit_copper": 100,
-        "source_time": "2026-12-03T19:15:02+00:00",
-        "build": "12.1.7.71263",
-        "status": "reference_only",
-        "recommended_quantity": 0
-      }
-    ],
-    "errors": [
-      {
-        "source": "AHledger item 7075",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 8952",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 191476",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 6889",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 201406",
-        "message": "HTTP Error 404: Not Found"
-      }
-    ],
-    "token": {
-      "status": "fresh",
-      "region": "us",
-      "game": "retail",
-      "price_copper": 2310500000,
-      "observed_at": "2026-12-03T21:35:35+00:00",
-      "fetched_at": "2026-12-03T21:51:00.097442+00:00",
-      "source": "wowtoken.app",
-      "source_url": "https://data.wowtoken.app/v2/current/retail.json"
-    },
-    "vendor_catalog": {
-      "build": "12.1.7.71263",
-      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71263",
-      "fetched_at": "2026-12-03T21:51:00.097442+00:00",
-      "catalog_rows": 176744,
-      "stable_stackable_rows": 24721,
-      "source": "Wago client DB2",
-      "matched_commodities": 10585,
-      "positive_vendor_references": 10271,
-      "commodity_count": 10668,
-      "commodity_scan_at": "2026-12-03T19:15:02+00:00",
-      "status": "reference_only",
-      "live_vendor_verified": false,
-      "below_reference_count": 2
-    },
-    "status": "partial",
-    "daily_brief": {
-      "generated_at": "2026-12-03T21:51:00.097442+00:00",
-      "time_limit_minutes": 15,
-      "session_cap_copper": 10000000,
-      "status": "skip",
-      "tasks": [],
-      "instructions": [
-        "Collect mail from your own completed sales.",
-        "Make no new purchases: no corroborated lot passed today's checks.",
-        "Log off; there is no reason to spend the full 15 minutes."
-      ],
-      "reason": "No current, corroborated vendor-reference lot fits the limits"
-    },
-    "trading_plan": {
-      "generated_at": "2026-12-03T21:51:00.097442+00:00",
-      "policy": {
-        "bankroll_copper": 2000000000,
-        "reserve_copper": 400000000,
-        "session_cap_copper": 400000000,
-        "position_cap_copper": 200000000,
-        "horizon_days": 7,
-        "maximum_hold_hours": 48,
-        "posting_duration_hours": 12,
-        "minimum_lot_profit_copper": 1000000,
-        "maximum_tasks": 3,
-        "auction_cut_bps": 500,
-        "deposit_allowance_unit_copper": 10000
-      },
-      "quote_checks": [],
-      "status": "data_required",
-      "reason": "Collect starting cash/inventory and live whole-lot quotes before buying"
-    },
-    "community": [
-      {
-        "provider": "r/woweconomy",
-        "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
-        "status": "unavailable",
-        "fetched_at": "2026-12-03T21:51:00.097442+00:00",
-        "entries": [],
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "provider": "TSM Blog",
-        "source_url": "https://blog.tradeskillmaster.com/feed/",
-        "status": "unavailable",
-        "fetched_at": "2026-12-03T21:51:00.097442+00:00",
-        "entries": [],
-        "message": "HTTP Error 403: Forbidden"
-      }
-    ]
-  }
+  "error": "Changed contents for existing region scan timestamp"
 }
