@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:54:49.393000+00:00",
+  "generated_at": "2026-12-05T02:41:35.040529+00:00",
   "mode": "live",
   "status": "unavailable",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16303,
-      "source_time": "2026-12-04T15:15:01+00:00",
-      "fetched_at": "2026-12-04T19:54:49.393000+00:00",
-      "sha256": "738fe192c82b3add48fea022efae44948ebd440515a202a38a3c73637791d2fa",
-      "age_hours": 4.66,
+      "row_count": 16247,
+      "source_time": "2026-12-05T00:15:00+00:00",
+      "fetched_at": "2026-12-05T02:41:35.040529+00:00",
+      "sha256": "4154eb8f22103bc1814b17ec2a3188fc80b7555e6a88e23420f5cfa48a67a188",
+      "age_hours": 2.44,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,14 +37,14 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10666,
-      "source_time": "2026-12-04T16:15:01+00:00",
-      "fetched_at": "2026-12-04T19:54:49.393000+00:00",
-      "sha256": "2fab16482623281fd71789fa3b081fa1642bf62c047626897dbf622f90bd9ff5",
-      "age_hours": 3.66,
+      "row_count": 10658,
+      "source_time": "2026-12-05T01:15:00+00:00",
+      "fetched_at": "2026-12-05T02:41:35.040529+00:00",
+      "sha256": "71fa723cc0add007c3b03fece5a4ec49a1ea4d7730899575a969220605362915",
+      "age_hours": 1.44,
       "fresh": true,
       "demand_fields_present": false,
-      "unnamed_rows": 167,
+      "unnamed_rows": 166,
       "positive_demand_rows": 0
     },
     {
@@ -62,9 +62,9 @@
       ],
       "row_count": 29599,
       "source_time": "2026-12-03T08:17:34+00:00",
-      "fetched_at": "2026-12-04T19:54:49.393000+00:00",
+      "fetched_at": "2026-12-05T02:41:35.040529+00:00",
       "sha256": "f0c37f407b7783ce99883f6c34d09106ce693c7e0d8ab0e10fc551d02424ee93",
-      "age_hours": 35.62,
+      "age_hours": 42.4,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 280,
@@ -93,12 +93,12 @@
   },
   "filters": {
     "filtered_out": {
-      "unnamed_item": 261,
-      "no_regional_match": 6,
-      "weak_demand": 23824,
-      "missing_prices": 2,
-      "over_unit_cap": 58,
-      "insufficient_return": 2817
+      "unnamed_item": 260,
+      "no_regional_match": 12,
+      "weak_demand": 23755,
+      "missing_prices": 10,
+      "over_unit_cap": 63,
+      "insufficient_return": 2804
     },
     "matching_candidates_before_limit": 1
   },
