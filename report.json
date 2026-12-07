@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:17:40.136308+00:00",
+  "generated_at": "2026-12-07T00:40:54.760117+00:00",
   "mode": "live",
   "status": "watch_only",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16142,
-      "source_time": "2026-12-06T15:15:01+00:00",
-      "fetched_at": "2026-12-06T18:17:40.136308+00:00",
-      "sha256": "afb3fe95037220ee7a2fabc719bc6e7439608566f15d23192be37a474a602b3f",
-      "age_hours": 3.04,
+      "row_count": 16134,
+      "source_time": "2026-12-06T21:15:00+00:00",
+      "fetched_at": "2026-12-07T00:40:54.760117+00:00",
+      "sha256": "e043fecae1633f3a87affe587561b483cf188b76a9809a9ffc18a6f8f3bdb1f7",
+      "age_hours": 3.43,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,14 +37,14 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10657,
-      "source_time": "2026-12-06T15:15:01+00:00",
-      "fetched_at": "2026-12-06T18:17:40.136308+00:00",
-      "sha256": "b1b6e482fc2e9d29e19207538c0abf6e70fbe110721347c2a59dc2913dd0e3f4",
-      "age_hours": 3.04,
+      "row_count": 10672,
+      "source_time": "2026-12-06T21:15:00+00:00",
+      "fetched_at": "2026-12-07T00:40:54.760117+00:00",
+      "sha256": "7b46cfb5cf10d12618fb37fc1f75746abc53afc2c687eeed3756856eb35a487f",
+      "age_hours": 3.43,
       "fresh": true,
       "demand_fields_present": false,
-      "unnamed_rows": 165,
+      "unnamed_rows": 164,
       "positive_demand_rows": 0
     },
     {
@@ -62,9 +62,9 @@
       ],
       "row_count": 29589,
       "source_time": "2026-12-05T08:59:21+00:00",
-      "fetched_at": "2026-12-06T18:17:40.136308+00:00",
+      "fetched_at": "2026-12-07T00:40:54.760117+00:00",
       "sha256": "3e206db89f490b1637d88e86fd0001931596645b7f994034467a18a6f7189e20",
-      "age_hours": 33.31,
+      "age_hours": 39.69,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
@@ -73,19 +73,19 @@
   ],
   "watchlist": [
     {
-      "item_id": 193216,
-      "name": "Dense Hide",
+      "item_id": 8244,
+      "name": "Flawless Draenethyst Sphere",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-06T15:15:01+00:00",
+      "source_time": "2026-12-06T21:15:00+00:00",
       "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 89800,
-      "research_max_buy_copper": 98399,
-      "conservative_resale_copper": 134820,
-      "projected_profit_copper": 28279,
-      "return_bps": 3149,
-      "regional_sale_rate": "0.107",
-      "regional_sold_per_day": "57.459",
+      "observed_buy_copper": 3000000,
+      "research_max_buy_copper": 3611465,
+      "conservative_resale_copper": 4572377,
+      "projected_profit_copper": 1333758,
+      "return_bps": 4445,
+      "regional_sale_rate": "0.125",
+      "regional_sold_per_day": "162.625",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -96,19 +96,42 @@
       ]
     },
     {
-      "item_id": 193217,
-      "name": "Dense Hide",
+      "item_id": 42459,
+      "name": "Glyph of Felguard",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-06T15:15:01+00:00",
+      "source_time": "2026-12-06T21:15:00+00:00",
       "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 88500,
-      "research_max_buy_copper": 94187,
-      "conservative_resale_copper": 129500,
-      "projected_profit_copper": 24525,
-      "return_bps": 2771,
-      "regional_sale_rate": "0.15",
-      "regional_sold_per_day": "426",
+      "observed_buy_copper": 100000,
+      "research_max_buy_copper": 110415,
+      "conservative_resale_copper": 149999,
+      "projected_profit_copper": 32499,
+      "return_bps": 3249,
+      "regional_sale_rate": "0.111",
+      "regional_sold_per_day": "7.659",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 111601,
+      "name": "Enormous Crescent Saberfish",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-06T21:15:00+00:00",
+      "regional_source_time": "2026-12-05T08:59:21+00:00",
+      "observed_buy_copper": 10000,
+      "research_max_buy_copper": 13065,
+      "conservative_resale_copper": 27031,
+      "projected_profit_copper": 5679,
+      "return_bps": 5679,
+      "regional_sale_rate": "0.148",
+      "regional_sold_per_day": "688.348",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -140,67 +163,56 @@
   },
   "filters": {
     "filtered_out": {
-      "unnamed_item": 259,
-      "no_regional_match": 2,
-      "weak_demand": 23633,
-      "missing_prices": 2,
-      "over_unit_cap": 54,
-      "insufficient_return": 2847
+      "unnamed_item": 258,
+      "no_regional_match": 20,
+      "weak_demand": 23623,
+      "missing_prices": 5,
+      "over_unit_cap": 44,
+      "insufficient_return": 2853
     },
-    "matching_candidates_before_limit": 2
+    "matching_candidates_before_limit": 3
   },
   "history": {
     "new_scans": 2,
-    "retained_scans": 207,
-    "retained_observations": 1405,
-    "first_observation": "2026-11-01T18:32:24+00:00",
-    "last_observation": "2026-12-06T15:15:01+00:00",
+    "retained_scans": 205,
+    "retained_observations": 1355,
+    "first_observation": "2026-11-02T03:32:23+00:00",
+    "last_observation": "2026-12-06T21:15:00+00:00",
     "coverage": "Shortlisted observations only; not complete market or sales history"
   },
   "enrichment": {
-    "generated_at": "2026-12-06T18:17:41.503948+00:00",
+    "generated_at": "2026-12-07T00:40:56.169732+00:00",
     "commodity_details": [],
     "vendor_candidates": [
       {
-        "item_id": 168793,
-        "name": "Bottle of Homemade Wine",
-        "reference_vendor_copper": 700000,
-        "snapshot_buy_copper": 100,
-        "spread_per_unit_copper": 699900,
-        "source_time": "2026-12-06T15:15:01+00:00",
+        "item_id": 221763,
+        "name": "Viridian Charmcap",
+        "reference_vendor_copper": 20000,
+        "snapshot_buy_copper": 13000,
+        "spread_per_unit_copper": 7000,
+        "source_time": "2026-12-06T21:15:00+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 223657,
-        "name": "Enchant Ring - Glimmering Critical Strike",
-        "reference_vendor_copper": 50000,
-        "snapshot_buy_copper": 40000,
-        "spread_per_unit_copper": 10000,
-        "source_time": "2026-12-06T15:15:01+00:00",
+        "item_id": 211879,
+        "name": "Algari Healing Potion",
+        "reference_vendor_copper": 7000,
+        "snapshot_buy_copper": 5000,
+        "spread_per_unit_copper": 2000,
+        "source_time": "2026-12-06T21:15:00+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 223663,
-        "name": "Enchant Ring - Glimmering Haste",
-        "reference_vendor_copper": 50000,
-        "snapshot_buy_copper": 40000,
-        "spread_per_unit_copper": 10000,
-        "source_time": "2026-12-06T15:15:01+00:00",
-        "build": "12.1.7.71319",
-        "status": "reference_only",
-        "recommended_quantity": 0
-      },
-      {
-        "item_id": 152495,
-        "name": "Coastal Mana Potion",
-        "reference_vendor_copper": 6000,
-        "snapshot_buy_copper": 100,
-        "spread_per_unit_copper": 5900,
-        "source_time": "2026-12-06T15:15:01+00:00",
+        "item_id": 154897,
+        "name": "Stringy Loins",
+        "reference_vendor_copper": 625,
+        "snapshot_buy_copper": 500,
+        "spread_per_unit_copper": 125,
+        "source_time": "2026-12-06T21:15:00+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
@@ -208,27 +220,27 @@
     ],
     "errors": [
       {
-        "source": "AHledger item 168793",
+        "source": "AHledger item 221763",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 223657",
+        "source": "AHledger item 211879",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 223663",
+        "source": "AHledger item 154897",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 152495",
+        "source": "AHledger item 8244",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 193216",
+        "source": "AHledger item 42459",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 193217",
+        "source": "AHledger item 111601",
         "message": "HTTP Error 404: Not Found"
       }
     ],
@@ -236,9 +248,9 @@
       "status": "fresh",
       "region": "us",
       "game": "retail",
-      "price_copper": 3647420000,
-      "observed_at": "2026-12-06T18:15:35+00:00",
-      "fetched_at": "2026-12-06T18:17:41.503948+00:00",
+      "price_copper": 3597510000,
+      "observed_at": "2026-12-07T00:35:35+00:00",
+      "fetched_at": "2026-12-07T00:40:56.169732+00:00",
       "source": "wowtoken.app",
       "source_url": "https://data.wowtoken.app/v2/current/retail.json"
     },
@@ -249,17 +261,17 @@
       "catalog_rows": 176744,
       "stable_stackable_rows": 24721,
       "source": "Wago client DB2",
-      "matched_commodities": 10575,
-      "positive_vendor_references": 10260,
-      "commodity_count": 10657,
-      "commodity_scan_at": "2026-12-06T15:15:01+00:00",
+      "matched_commodities": 10591,
+      "positive_vendor_references": 10276,
+      "commodity_count": 10672,
+      "commodity_scan_at": "2026-12-06T21:15:00+00:00",
       "status": "reference_only",
       "live_vendor_verified": false,
-      "below_reference_count": 4
+      "below_reference_count": 3
     },
     "status": "partial",
     "daily_brief": {
-      "generated_at": "2026-12-06T18:17:41.503948+00:00",
+      "generated_at": "2026-12-07T00:40:56.169732+00:00",
       "time_limit_minutes": 15,
       "session_cap_copper": 10000000,
       "status": "skip",
@@ -272,7 +284,7 @@
       "reason": "No current, corroborated vendor-reference lot fits the limits"
     },
     "trading_plan": {
-      "generated_at": "2026-12-06T18:17:41.503948+00:00",
+      "generated_at": "2026-12-07T00:40:56.169732+00:00",
       "policy": {
         "bankroll_copper": 2000000000,
         "reserve_copper": 400000000,
@@ -295,17 +307,52 @@
         "provider": "r/woweconomy",
         "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
         "status": "unavailable",
-        "fetched_at": "2026-12-06T18:17:41.503948+00:00",
+        "fetched_at": "2026-12-07T00:40:56.169732+00:00",
         "entries": [],
         "message": "HTTP Error 404: Not Found"
       },
       {
         "provider": "TSM Blog",
         "source_url": "https://blog.tradeskillmaster.com/feed/",
-        "status": "unavailable",
-        "fetched_at": "2026-12-06T18:17:41.503948+00:00",
-        "entries": [],
-        "message": "HTTP Error 403: Forbidden"
+        "status": "available",
+        "fetched_at": "2026-12-07T00:40:56.169732+00:00",
+        "entries": [
+          {
+            "title": "TSM 4.15 brings WoW: Forever Support, plus New Desktop app",
+            "url": "https://blog.tradeskillmaster.com/tsm-4-15-brings-wow-forever-support-plus-new-desktop-app/",
+            "published_at": "2026-11-01T23:52:13+00:00",
+            "age_days": 35,
+            "use": "research_lead_only"
+          },
+          {
+            "title": "Re-introducing Public TSM Groups",
+            "url": "https://blog.tradeskillmaster.com/re-introducing-public-tsm-groups/",
+            "published_at": "2024-11-17T21:04:08+00:00",
+            "age_days": 749,
+            "use": "research_lead_only"
+          },
+          {
+            "title": "Announcing the new TSM Website and Premium Plans!",
+            "url": "https://blog.tradeskillmaster.com/announcing-the-new-tsm-website-and-premium-plans/",
+            "published_at": "2024-09-04T20:02:23+00:00",
+            "age_days": 823,
+            "use": "research_lead_only"
+          },
+          {
+            "title": "We are Hiring a Senior React Front-End Developer",
+            "url": "https://blog.tradeskillmaster.com/we-are-hiring-a-react-front-end-developer/",
+            "published_at": "2024-06-29T02:49:08+00:00",
+            "age_days": 890,
+            "use": "research_lead_only"
+          },
+          {
+            "title": "Announcing TSM 4.14 Beta Test!",
+            "url": "https://blog.tradeskillmaster.com/announcing-tsm-4-14-beta-test/",
+            "published_at": "2024-06-22T16:07:21+00:00",
+            "age_days": 897,
+            "use": "research_lead_only"
+          }
+        ]
       }
     ]
   }
