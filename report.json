@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:59:07.956499+00:00",
+  "generated_at": "2026-12-07T23:19:37.301371+00:00",
   "mode": "live",
   "status": "watch_only",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16134,
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "fetched_at": "2026-12-07T08:59:07.956499+00:00",
-      "sha256": "da0150dcc767f882d54298fa54f0aca466d02331115b97250978d396a0005b92",
-      "age_hours": 2.74,
+      "row_count": 16154,
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "fetched_at": "2026-12-07T23:19:37.301371+00:00",
+      "sha256": "9558e011cad667a8186eb9ec41ead9854deee23cec95432bccdb726dd889d65a",
+      "age_hours": 2.08,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 94,
@@ -37,14 +37,14 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10670,
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "fetched_at": "2026-12-07T08:59:07.956499+00:00",
-      "sha256": "f281e1ddfb1c985f98e8c605178ac5d9e4fc6c74039f90da3f868cd797984c6b",
-      "age_hours": 2.74,
+      "row_count": 10662,
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "fetched_at": "2026-12-07T23:19:37.301371+00:00",
+      "sha256": "34a68cff1d75bd6cedc71d5fa52a8e4d195e547713408b9da7bdea222656ec8e",
+      "age_hours": 2.08,
       "fresh": true,
       "demand_fields_present": false,
-      "unnamed_rows": 164,
+      "unnamed_rows": 165,
       "positive_demand_rows": 0
     },
     {
@@ -60,32 +60,56 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29589,
-      "source_time": "2026-12-05T08:59:21+00:00",
-      "fetched_at": "2026-12-07T08:59:07.956499+00:00",
-      "sha256": "3e206db89f490b1637d88e86fd0001931596645b7f994034467a18a6f7189e20",
-      "age_hours": 48.0,
+      "row_count": 29607,
+      "source_time": "2026-12-06T09:01:32+00:00",
+      "fetched_at": "2026-12-07T23:19:37.301371+00:00",
+      "sha256": "2c68d80453b2e83a8a973d206d7e40a89884bd719a9967aba4200ec3e0133c63",
+      "age_hours": 38.3,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
-      "positive_demand_rows": 19957
+      "positive_demand_rows": 20167
     }
   ],
   "watchlist": [
     {
-      "item_id": 244640,
-      "name": "Forest Hunter's Armor Kit",
+      "item_id": 258909,
+      "name": "Tarnished Dawnlit Signet",
+      "scope": "realm",
+      "market": "Proudmoore-US items",
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "regional_source_time": "2026-12-06T09:01:32+00:00",
+      "observed_buy_copper": 1000000,
+      "research_max_buy_copper": 4029165,
+      "conservative_resale_copper": 5099999,
+      "projected_profit_copper": 3834999,
+      "return_bps": 38349,
+      "regional_sale_rate": "0.102",
+      "regional_sold_per_day": "1.836",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed",
+        "Base item CSV does not verify equipment or other item variants"
+      ]
+    },
+    {
+      "item_id": 191359,
+      "name": "Phial of Elemental Chaos",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 2004500,
-      "research_max_buy_copper": 3318400,
-      "conservative_resale_copper": 4202190,
-      "projected_profit_copper": 1977580,
-      "return_bps": 9865,
-      "regional_sale_rate": "0.592",
-      "regional_sold_per_day": "97.68",
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "regional_source_time": "2026-12-06T09:01:32+00:00",
+      "observed_buy_copper": 10000,
+      "research_max_buy_copper": 360765,
+      "conservative_resale_copper": 466231,
+      "projected_profit_copper": 422919,
+      "return_bps": 422919,
+      "regional_sale_rate": "0.102",
+      "regional_sold_per_day": "4.182",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -96,19 +120,19 @@
       ]
     },
     {
-      "item_id": 241151,
-      "name": "Rootland Crab Lure",
+      "item_id": 236774,
+      "name": "Azeroot",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 7500,
-      "research_max_buy_copper": 471059,
-      "conservative_resale_copper": 605549,
-      "projected_profit_copper": 557771,
-      "return_bps": 743694,
-      "regional_sale_rate": "0.177",
-      "regional_sold_per_day": "21.417",
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "regional_source_time": "2026-12-06T09:01:32+00:00",
+      "observed_buy_copper": 100000,
+      "research_max_buy_copper": 100845,
+      "conservative_resale_copper": 137910,
+      "projected_profit_copper": 21014,
+      "return_bps": 2101,
+      "regional_sale_rate": "0.634",
+      "regional_sold_per_day": "16085.214",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -119,65 +143,19 @@
       ]
     },
     {
-      "item_id": 194751,
-      "name": "Blazing Ink",
+      "item_id": 203763,
+      "name": "Glyph of the Heaved Armament",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 54000,
-      "research_max_buy_copper": 70668,
-      "conservative_resale_copper": 99792,
-      "projected_profit_copper": 30802,
-      "return_bps": 5704,
-      "regional_sale_rate": "0.115",
-      "regional_sold_per_day": "93.035",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 224828,
-      "name": "Weavercloth",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 30000,
-      "research_max_buy_copper": 30553,
-      "conservative_resale_copper": 49120,
-      "projected_profit_copper": 6664,
-      "return_bps": 2221,
-      "regional_sale_rate": "0.726",
-      "regional_sold_per_day": "1560.174",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 6358,
-      "name": "Oily Blackmouth",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-07T06:15:01+00:00",
-      "regional_source_time": "2026-12-05T08:59:21+00:00",
-      "observed_buy_copper": 12000,
-      "research_max_buy_copper": 13069,
-      "conservative_resale_copper": 27035,
-      "projected_profit_copper": 3683,
-      "return_bps": 3069,
-      "regional_sale_rate": "0.141",
-      "regional_sold_per_day": "373.509",
+      "source_time": "2026-12-07T21:15:01+00:00",
+      "regional_source_time": "2026-12-06T09:01:32+00:00",
+      "observed_buy_copper": 18000,
+      "research_max_buy_copper": 29232,
+      "conservative_resale_copper": 47452,
+      "projected_profit_copper": 17079,
+      "return_bps": 9488,
+      "regional_sale_rate": "0.116",
+      "regional_sold_per_day": "725.928",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -209,89 +187,111 @@
   },
   "filters": {
     "filtered_out": {
-      "unnamed_item": 258,
-      "no_regional_match": 33,
-      "weak_demand": 23608,
-      "missing_prices": 5,
-      "over_unit_cap": 44,
-      "insufficient_return": 2851
+      "unnamed_item": 259,
+      "no_regional_match": 2,
+      "weak_demand": 23659,
+      "missing_prices": 6,
+      "over_unit_cap": 83,
+      "insufficient_return": 2803
     },
-    "matching_candidates_before_limit": 5
+    "matching_candidates_before_limit": 4
   },
   "history": {
-    "new_scans": 2,
-    "retained_scans": 204,
-    "retained_observations": 1341,
+    "new_scans": 3,
+    "retained_scans": 207,
+    "retained_observations": 1345,
     "first_observation": "2026-11-03T07:32:24+00:00",
-    "last_observation": "2026-12-07T06:15:01+00:00",
+    "last_observation": "2026-12-07T21:15:01+00:00",
     "coverage": "Shortlisted observations only; not complete market or sales history"
   },
   "enrichment": {
-    "generated_at": "2026-12-07T08:59:09.027243+00:00",
+    "generated_at": "2026-12-07T23:19:38.655909+00:00",
     "commodity_details": [],
     "vendor_candidates": [
       {
-        "item_id": 260640,
-        "name": "Crooked Bird Talons",
-        "reference_vendor_copper": 20333,
-        "snapshot_buy_copper": 10400,
-        "spread_per_unit_copper": 9933,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "item_id": 223671,
+        "name": "Enchant Ring - Glimmering Versatility",
+        "reference_vendor_copper": 50000,
+        "snapshot_buy_copper": 35000,
+        "spread_per_unit_copper": 15000,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 260620,
-        "name": "Stone Droppings",
-        "reference_vendor_copper": 6379,
+        "item_id": 155598,
+        "name": "Severed Mandible",
+        "reference_vendor_copper": 3314,
+        "snapshot_buy_copper": 1000,
+        "spread_per_unit_copper": 2314,
+        "source_time": "2026-12-07T21:15:01+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 155610,
+        "name": "Stinging Nettle",
+        "reference_vendor_copper": 4001,
         "snapshot_buy_copper": 2200,
-        "spread_per_unit_copper": 4179,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "spread_per_unit_copper": 1801,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 260651,
-        "name": "Lustrous Wildlife Pelt",
-        "reference_vendor_copper": 19528,
-        "snapshot_buy_copper": 15500,
-        "spread_per_unit_copper": 4028,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "item_id": 163225,
+        "name": "Battle Potion of Stamina",
+        "reference_vendor_copper": 2500,
+        "snapshot_buy_copper": 1100,
+        "spread_per_unit_copper": 1400,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 260614,
-        "name": "Unrecognizable Organ",
-        "reference_vendor_copper": 7214,
-        "snapshot_buy_copper": 3300,
-        "spread_per_unit_copper": 3914,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "item_id": 192636,
+        "name": "Woolly Mountain Pelt",
+        "reference_vendor_copper": 5842,
+        "snapshot_buy_copper": 4500,
+        "spread_per_unit_copper": 1342,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 260657,
-        "name": "Holey Organ",
-        "reference_vendor_copper": 6372,
-        "snapshot_buy_copper": 3300,
-        "spread_per_unit_copper": 3072,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "item_id": 158870,
+        "name": "Wooly Hair",
+        "reference_vendor_copper": 3239,
+        "snapshot_buy_copper": 2000,
+        "spread_per_unit_copper": 1239,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
       },
       {
-        "item_id": 81414,
-        "name": "Pearl Milk Tea",
-        "reference_vendor_copper": 1300,
-        "snapshot_buy_copper": 500,
-        "spread_per_unit_copper": 800,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "item_id": 60576,
+        "name": "Rending Fang",
+        "reference_vendor_copper": 2073,
+        "snapshot_buy_copper": 1000,
+        "spread_per_unit_copper": 1073,
+        "source_time": "2026-12-07T21:15:01+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 69237,
+        "name": "Living Ember",
+        "reference_vendor_copper": 2000,
+        "snapshot_buy_copper": 1500,
+        "spread_per_unit_copper": 500,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
@@ -300,9 +300,20 @@
         "item_id": 154899,
         "name": "Thick Paleo Steak",
         "reference_vendor_copper": 625,
-        "snapshot_buy_copper": 400,
-        "spread_per_unit_copper": 225,
-        "source_time": "2026-12-07T06:15:01+00:00",
+        "snapshot_buy_copper": 200,
+        "spread_per_unit_copper": 425,
+        "source_time": "2026-12-07T21:15:01+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 8146,
+        "name": "Wicked Claw",
+        "reference_vendor_copper": 500,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 400,
+        "source_time": "2026-12-07T21:15:01+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
@@ -310,27 +321,35 @@
     ],
     "errors": [
       {
-        "source": "AHledger item 260640",
+        "source": "AHledger item 223671",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 260620",
+        "source": "AHledger item 155598",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 260651",
+        "source": "AHledger item 155610",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 260614",
+        "source": "AHledger item 163225",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 260657",
+        "source": "AHledger item 192636",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 81414",
+        "source": "AHledger item 158870",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 60576",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 69237",
         "message": "HTTP Error 404: Not Found"
       },
       {
@@ -338,23 +357,19 @@
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 244640",
+        "source": "AHledger item 8146",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 241151",
+        "source": "AHledger item 191359",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 194751",
+        "source": "AHledger item 236774",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 224828",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 6358",
+        "source": "AHledger item 203763",
         "message": "HTTP Error 404: Not Found"
       }
     ],
@@ -362,30 +377,30 @@
       "status": "fresh",
       "region": "us",
       "game": "retail",
-      "price_copper": 3558340000,
-      "observed_at": "2026-12-07T08:55:35+00:00",
-      "fetched_at": "2026-12-07T08:59:09.027243+00:00",
+      "price_copper": 3730580000,
+      "observed_at": "2026-12-07T23:15:35+00:00",
+      "fetched_at": "2026-12-07T23:19:38.655909+00:00",
       "source": "wowtoken.app",
       "source_url": "https://data.wowtoken.app/v2/current/retail.json"
     },
     "vendor_catalog": {
       "build": "12.1.7.71319",
       "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71319",
-      "fetched_at": "2026-12-06T18:17:41.503948+00:00",
+      "fetched_at": "2026-12-07T23:19:38.655909+00:00",
       "catalog_rows": 176744,
       "stable_stackable_rows": 24721,
       "source": "Wago client DB2",
-      "matched_commodities": 10589,
-      "positive_vendor_references": 10274,
-      "commodity_count": 10670,
-      "commodity_scan_at": "2026-12-07T06:15:01+00:00",
+      "matched_commodities": 10580,
+      "positive_vendor_references": 10265,
+      "commodity_count": 10662,
+      "commodity_scan_at": "2026-12-07T21:15:01+00:00",
       "status": "reference_only",
       "live_vendor_verified": false,
-      "below_reference_count": 7
+      "below_reference_count": 13
     },
     "status": "partial",
     "daily_brief": {
-      "generated_at": "2026-12-07T08:59:09.027243+00:00",
+      "generated_at": "2026-12-07T23:19:38.655909+00:00",
       "time_limit_minutes": 15,
       "session_cap_copper": 10000000,
       "status": "skip",
@@ -398,7 +413,7 @@
       "reason": "No current, corroborated vendor-reference lot fits the limits"
     },
     "trading_plan": {
-      "generated_at": "2026-12-07T08:59:09.027243+00:00",
+      "generated_at": "2026-12-07T23:19:38.655909+00:00",
       "policy": {
         "bankroll_copper": 2000000000,
         "reserve_copper": 400000000,
@@ -421,7 +436,7 @@
         "provider": "r/woweconomy",
         "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
         "status": "unavailable",
-        "fetched_at": "2026-12-07T08:59:09.027243+00:00",
+        "fetched_at": "2026-12-07T23:19:38.655909+00:00",
         "entries": [],
         "message": "HTTP Error 404: Not Found"
       },
@@ -429,7 +444,7 @@
         "provider": "TSM Blog",
         "source_url": "https://blog.tradeskillmaster.com/feed/",
         "status": "unavailable",
-        "fetched_at": "2026-12-07T08:59:09.027243+00:00",
+        "fetched_at": "2026-12-07T23:19:38.655909+00:00",
         "entries": [],
         "message": "HTTP Error 403: Forbidden"
       }
