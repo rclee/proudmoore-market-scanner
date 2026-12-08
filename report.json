@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:37:25.282806+00:00",
+  "generated_at": "2026-12-08T20:53:50.971927+00:00",
   "mode": "live",
   "status": "watch_only",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16179,
-      "source_time": "2026-12-08T06:15:01+00:00",
-      "fetched_at": "2026-12-08T08:37:25.282806+00:00",
-      "sha256": "e4a74c2746843da493ca618ae3e08710c42f6e4ae50cc850515afae492fb37fd",
-      "age_hours": 2.37,
+      "row_count": 16162,
+      "source_time": "2026-12-08T18:23:22+00:00",
+      "fetched_at": "2026-12-08T20:53:50.971927+00:00",
+      "sha256": "0446d345b2fe937d1ff032ca9449f11cd29384f405b6cad560cec08f90139135",
+      "age_hours": 2.51,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 93,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10670,
-      "source_time": "2026-12-08T06:15:01+00:00",
-      "fetched_at": "2026-12-08T08:37:25.282806+00:00",
-      "sha256": "b10f44d25183a690d3147c7fb6df7cb5dd2c761d487c76db360d3bcc93006078",
-      "age_hours": 2.37,
+      "row_count": 10668,
+      "source_time": "2026-12-08T17:23:21+00:00",
+      "fetched_at": "2026-12-08T20:53:50.971927+00:00",
+      "sha256": "82ce72345ddbc8a11652849597c65d5acee03c23d88d30818d8be490cf599c1f",
+      "age_hours": 3.51,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 165,
@@ -60,15 +60,15 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29607,
-      "source_time": "2026-12-06T09:01:32+00:00",
-      "fetched_at": "2026-12-08T08:37:25.282806+00:00",
-      "sha256": "2c68d80453b2e83a8a973d206d7e40a89884bd719a9967aba4200ec3e0133c63",
-      "age_hours": 47.6,
+      "row_count": 29614,
+      "source_time": "2026-12-08T08:37:05+00:00",
+      "fetched_at": "2026-12-08T20:53:50.971927+00:00",
+      "sha256": "2b1b66f51701dc0db5d2c6d2186725198f21f0138ecfe34dc7de956817e25680",
+      "age_hours": 12.28,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
-      "positive_demand_rows": 20167
+      "positive_demand_rows": 19833
     }
   ],
   "watchlist": [
@@ -77,15 +77,15 @@
       "name": "Elegant Artisan's Herbalism Hat",
       "scope": "realm",
       "market": "Proudmoore-US items",
-      "source_time": "2026-12-08T06:15:01+00:00",
-      "regional_source_time": "2026-12-06T09:01:32+00:00",
+      "source_time": "2026-12-08T18:23:22+00:00",
+      "regional_source_time": "2026-12-08T08:37:05+00:00",
       "observed_buy_copper": 1000000,
-      "research_max_buy_copper": 1820084,
-      "conservative_resale_copper": 2309581,
-      "projected_profit_copper": 1184101,
-      "return_bps": 11841,
+      "research_max_buy_copper": 1826760,
+      "conservative_resale_copper": 2318014,
+      "projected_profit_copper": 1192113,
+      "return_bps": 11921,
       "regional_sale_rate": "0.152",
-      "regional_sold_per_day": "1.368",
+      "regional_sold_per_day": "1.52",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -97,19 +97,19 @@
       ]
     },
     {
-      "item_id": 171315,
-      "name": "Nightshade",
+      "item_id": 177062,
+      "name": "Penumbra Thread",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-08T06:15:01+00:00",
-      "regional_source_time": "2026-12-06T09:01:32+00:00",
-      "observed_buy_copper": 82500,
-      "research_max_buy_copper": 83792,
-      "conservative_resale_copper": 116370,
-      "projected_profit_copper": 18051,
-      "return_bps": 2188,
-      "regional_sale_rate": "0.518",
-      "regional_sold_per_day": "23673.636",
+      "source_time": "2026-12-08T17:23:21+00:00",
+      "regional_source_time": "2026-12-08T08:37:05+00:00",
+      "observed_buy_copper": 100,
+      "research_max_buy_copper": 57594,
+      "conservative_resale_copper": 83277,
+      "projected_profit_copper": 69013,
+      "return_bps": 6901300,
+      "regional_sale_rate": "0.374",
+      "regional_sold_per_day": "644.028",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -120,19 +120,19 @@
       ]
     },
     {
-      "item_id": 170554,
-      "name": "Vigil's Torch",
+      "item_id": 32193,
+      "name": "Bold Crimson Spinel",
       "scope": "commodities",
       "market": "US commodities",
-      "source_time": "2026-12-08T06:15:01+00:00",
-      "regional_source_time": "2026-12-06T09:01:32+00:00",
-      "observed_buy_copper": 52500,
-      "research_max_buy_copper": 53394,
-      "conservative_resale_copper": 77972,
-      "projected_profit_copper": 11573,
-      "return_bps": 2204,
-      "regional_sale_rate": "0.346",
-      "regional_sold_per_day": "8098.476",
+      "source_time": "2026-12-08T17:23:21+00:00",
+      "regional_source_time": "2026-12-08T08:37:05+00:00",
+      "observed_buy_copper": 125000,
+      "research_max_buy_copper": 127041,
+      "conservative_resale_copper": 171000,
+      "projected_profit_copper": 27450,
+      "return_bps": 2196,
+      "regional_sale_rate": "0.331",
+      "regional_sold_per_day": "91.356",
       "status": "watch_only",
       "recommended_quantity": 0,
       "blockers": [
@@ -165,33 +165,88 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 258,
-      "no_regional_match": 15,
-      "weak_demand": 23680,
-      "missing_prices": 7,
-      "over_unit_cap": 92,
-      "insufficient_return": 2794
+      "no_regional_match": 6,
+      "weak_demand": 23724,
+      "missing_prices": 8,
+      "over_unit_cap": 55,
+      "insufficient_return": 2776
     },
     "matching_candidates_before_limit": 3
   },
   "history": {
-    "new_scans": 2,
-    "retained_scans": 207,
-    "retained_observations": 1317,
-    "first_observation": "2026-11-03T16:22:38+00:00",
-    "last_observation": "2026-12-08T06:15:01+00:00",
+    "new_scans": 3,
+    "retained_scans": 205,
+    "retained_observations": 1271,
+    "first_observation": "2026-11-03T23:23:59+00:00",
+    "last_observation": "2026-12-08T18:23:22+00:00",
     "coverage": "Shortlisted observations only; not complete market or sales history"
   },
   "enrichment": {
-    "generated_at": "2026-12-08T08:37:26.758718+00:00",
+    "generated_at": "2026-12-08T20:53:52.087394+00:00",
     "commodity_details": [],
     "vendor_candidates": [
       {
-        "item_id": 191396,
-        "name": "Potion of Gusts",
-        "reference_vendor_copper": 3000,
-        "snapshot_buy_copper": 1500,
-        "spread_per_unit_copper": 1500,
-        "source_time": "2026-12-08T06:15:01+00:00",
+        "item_id": 177062,
+        "name": "Penumbra Thread",
+        "reference_vendor_copper": 27500,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 27400,
+        "source_time": "2026-12-08T17:23:21+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 177061,
+        "name": "Twilight Bark",
+        "reference_vendor_copper": 1250,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 1150,
+        "source_time": "2026-12-08T17:23:21+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 193050,
+        "name": "Tattered Wildercloth",
+        "reference_vendor_copper": 500,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 400,
+        "source_time": "2026-12-08T17:23:21+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 193259,
+        "name": "Flawless Proto Dragon Scale",
+        "reference_vendor_copper": 200,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 100,
+        "source_time": "2026-12-08T17:23:21+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 193213,
+        "name": "Adamant Scales",
+        "reference_vendor_copper": 150,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 50,
+        "source_time": "2026-12-08T17:23:21+00:00",
+        "build": "12.1.7.71319",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 193214,
+        "name": "Adamant Scales",
+        "reference_vendor_copper": 150,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 50,
+        "source_time": "2026-12-08T17:23:21+00:00",
         "build": "12.1.7.71319",
         "status": "reference_only",
         "recommended_quantity": 0
@@ -199,15 +254,31 @@
     ],
     "errors": [
       {
-        "source": "AHledger item 191396",
+        "source": "AHledger item 177062",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 171315",
+        "source": "AHledger item 177061",
         "message": "HTTP Error 404: Not Found"
       },
       {
-        "source": "AHledger item 170554",
+        "source": "AHledger item 193050",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 193259",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 193213",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 193214",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 32193",
         "message": "HTTP Error 404: Not Found"
       }
     ],
@@ -215,9 +286,9 @@
       "status": "fresh",
       "region": "us",
       "game": "retail",
-      "price_copper": 3303000000,
-      "observed_at": "2026-12-08T08:35:35+00:00",
-      "fetched_at": "2026-12-08T08:37:26.758718+00:00",
+      "price_copper": 3800850000,
+      "observed_at": "2026-12-08T20:43:52+00:00",
+      "fetched_at": "2026-12-08T20:53:52.087394+00:00",
       "source": "wowtoken.app",
       "source_url": "https://data.wowtoken.app/v2/current/retail.json"
     },
@@ -228,17 +299,17 @@
       "catalog_rows": 176744,
       "stable_stackable_rows": 24721,
       "source": "Wago client DB2",
-      "matched_commodities": 10588,
-      "positive_vendor_references": 10273,
-      "commodity_count": 10670,
-      "commodity_scan_at": "2026-12-08T06:15:01+00:00",
+      "matched_commodities": 10585,
+      "positive_vendor_references": 10270,
+      "commodity_count": 10668,
+      "commodity_scan_at": "2026-12-08T17:23:21+00:00",
       "status": "reference_only",
       "live_vendor_verified": false,
-      "below_reference_count": 1
+      "below_reference_count": 6
     },
     "status": "partial",
     "daily_brief": {
-      "generated_at": "2026-12-08T08:37:26.758718+00:00",
+      "generated_at": "2026-12-08T20:53:52.087394+00:00",
       "time_limit_minutes": 15,
       "session_cap_copper": 10000000,
       "status": "skip",
@@ -251,7 +322,7 @@
       "reason": "No current, corroborated vendor-reference lot fits the limits"
     },
     "trading_plan": {
-      "generated_at": "2026-12-08T08:37:26.758718+00:00",
+      "generated_at": "2026-12-08T20:53:52.087394+00:00",
       "policy": {
         "bankroll_copper": 2000000000,
         "reserve_copper": 400000000,
@@ -274,7 +345,7 @@
         "provider": "r/woweconomy",
         "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
         "status": "unavailable",
-        "fetched_at": "2026-12-08T08:37:26.758718+00:00",
+        "fetched_at": "2026-12-08T20:53:52.087394+00:00",
         "entries": [],
         "message": "HTTP Error 404: Not Found"
       },
@@ -282,7 +353,7 @@
         "provider": "TSM Blog",
         "source_url": "https://blog.tradeskillmaster.com/feed/",
         "status": "unavailable",
-        "fetched_at": "2026-12-08T08:37:26.758718+00:00",
+        "fetched_at": "2026-12-08T20:53:52.087394+00:00",
         "entries": [],
         "message": "HTTP Error 403: Forbidden"
       }
