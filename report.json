@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T01:35:43.151484+00:00",
+  "generated_at": "2026-12-16T12:54:06.804973+00:00",
   "mode": "live",
-  "status": "unavailable",
+  "status": "watch_only",
   "feeds": [
     {
       "scope": "realm",
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16118,
-      "source_time": "2026-12-15T21:22:47+00:00",
-      "fetched_at": "2026-12-16T01:35:43.151484+00:00",
-      "sha256": "b374279f4f09ab3142f005816dc4dc3c307796d89fb0ad5ba5e75c3cfe323d90",
-      "age_hours": 4.22,
+      "row_count": 16089,
+      "source_time": "2026-12-16T12:22:46+00:00",
+      "fetched_at": "2026-12-16T12:54:06.804973+00:00",
+      "sha256": "839641cc350fc6ca0e297400cf558a58d7095044149194a228d8c59192a7b42e",
+      "age_hours": 0.52,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 91,
@@ -37,14 +37,14 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10642,
-      "source_time": "2026-12-15T23:22:49+00:00",
-      "fetched_at": "2026-12-16T01:35:43.151484+00:00",
-      "sha256": "1f6582fe8ab1f84af48c052e4fb145db75d241c47f51ea906d13489662e9ef9f",
-      "age_hours": 2.22,
+      "row_count": 10636,
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "fetched_at": "2026-12-16T12:54:06.804973+00:00",
+      "sha256": "cb622bd59085b09e2e24c112191f9d9be25aca4ee03ae8426f79d32f4d1283f9",
+      "age_hours": 4.52,
       "fresh": true,
       "demand_fields_present": false,
-      "unnamed_rows": 163,
+      "unnamed_rows": 165,
       "positive_demand_rows": 0
     },
     {
@@ -60,18 +60,134 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29580,
-      "source_time": "2026-12-14T08:35:16+00:00",
-      "fetched_at": "2026-12-16T01:35:43.151484+00:00",
-      "sha256": "2720f9650b777b8af816c72671a9f7022e1eb90e1a1429a4b4181197d92feb42",
-      "age_hours": 41.01,
+      "row_count": 29571,
+      "source_time": "2026-12-16T08:39:04+00:00",
+      "fetched_at": "2026-12-16T12:54:06.804973+00:00",
+      "sha256": "137a46fadf4559ac5c2d47325e94e7b34491ea0a385890b6020fbc4cacad6953",
+      "age_hours": 4.25,
       "fresh": true,
       "demand_fields_present": true,
-      "unnamed_rows": 275,
-      "positive_demand_rows": 20390
+      "unnamed_rows": 278,
+      "positive_demand_rows": 17272
     }
   ],
-  "watchlist": [],
+  "watchlist": [
+    {
+      "item_id": 74651,
+      "name": "Shrimp Dumplings",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "regional_source_time": "2026-12-16T08:39:04+00:00",
+      "observed_buy_copper": 109700,
+      "research_max_buy_copper": 126899,
+      "conservative_resale_copper": 170820,
+      "projected_profit_copper": 42579,
+      "return_bps": 3881,
+      "regional_sale_rate": "0.147",
+      "regional_sold_per_day": "160.083",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 72094,
+      "name": "Black Trillium Ore",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "regional_source_time": "2026-12-16T08:39:04+00:00",
+      "observed_buy_copper": 120000,
+      "research_max_buy_copper": 127041,
+      "conservative_resale_copper": 171000,
+      "projected_profit_copper": 32450,
+      "return_bps": 2704,
+      "regional_sale_rate": "0.221",
+      "regional_sold_per_day": "5384.665",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 72103,
+      "name": "White Trillium Ore",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "regional_source_time": "2026-12-16T08:39:04+00:00",
+      "observed_buy_copper": 120000,
+      "research_max_buy_copper": 127041,
+      "conservative_resale_copper": 171000,
+      "projected_profit_copper": 32450,
+      "return_bps": 2704,
+      "regional_sale_rate": "0.244",
+      "regional_sold_per_day": "3411.608",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 108305,
+      "name": "Cobalt Ore Nugget",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "regional_source_time": "2026-12-16T08:39:04+00:00",
+      "observed_buy_copper": 20000,
+      "research_max_buy_copper": 42431,
+      "conservative_resale_copper": 64125,
+      "projected_profit_copper": 30918,
+      "return_bps": 15459,
+      "regional_sale_rate": "0.183",
+      "regional_sold_per_day": "80.703",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 171315,
+      "name": "Nightshade",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-16T08:22:46+00:00",
+      "regional_source_time": "2026-12-16T08:39:04+00:00",
+      "observed_buy_copper": 59900,
+      "research_max_buy_copper": 71022,
+      "conservative_resale_copper": 100239,
+      "projected_profit_copper": 25327,
+      "return_bps": 4228,
+      "regional_sale_rate": "0.272",
+      "regional_sold_per_day": "2091.68",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    }
+  ],
   "actionable_buy_count": 0,
   "config": {
     "region": "us",
@@ -93,14 +209,185 @@
   },
   "filters": {
     "filtered_out": {
-      "unnamed_item": 254,
-      "no_regional_match": 5,
-      "weak_demand": 23722,
-      "missing_prices": 8,
-      "over_unit_cap": 39,
-      "insufficient_return": 2726
+      "unnamed_item": 256,
+      "no_regional_match": 0,
+      "weak_demand": 23817,
+      "missing_prices": 4,
+      "over_unit_cap": 35,
+      "insufficient_return": 2608
     },
-    "matching_candidates_before_limit": 6
+    "matching_candidates_before_limit": 5
   },
-  "error": "Changed contents for existing region scan timestamp"
+  "history": {
+    "new_scans": 3,
+    "retained_scans": 177,
+    "retained_observations": 756,
+    "first_observation": "2026-11-12T09:21:18+00:00",
+    "last_observation": "2026-12-16T08:22:46+00:00",
+    "coverage": "Shortlisted observations only; not complete market or sales history"
+  },
+  "enrichment": {
+    "generated_at": "2026-12-16T12:54:08.054437+00:00",
+    "commodity_details": [],
+    "vendor_candidates": [
+      {
+        "item_id": 109222,
+        "name": "Draenic Mana Potion",
+        "reference_vendor_copper": 6000,
+        "snapshot_buy_copper": 3300,
+        "spread_per_unit_copper": 2700,
+        "source_time": "2026-12-16T08:22:46+00:00",
+        "build": "12.1.7.71423",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 23116,
+        "name": "Rigid Azure Moonstone",
+        "reference_vendor_copper": 6750,
+        "snapshot_buy_copper": 5000,
+        "spread_per_unit_copper": 1750,
+        "source_time": "2026-12-16T08:22:46+00:00",
+        "build": "12.1.7.71423",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 191378,
+        "name": "Refreshing Healing Potion",
+        "reference_vendor_copper": 1000,
+        "snapshot_buy_copper": 200,
+        "spread_per_unit_copper": 800,
+        "source_time": "2026-12-16T08:22:46+00:00",
+        "build": "12.1.7.71423",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 197747,
+        "name": "Mighty Mammoth Ribs",
+        "reference_vendor_copper": 200,
+        "snapshot_buy_copper": 100,
+        "spread_per_unit_copper": 100,
+        "source_time": "2026-12-16T08:22:46+00:00",
+        "build": "12.1.7.71423",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      }
+    ],
+    "errors": [
+      {
+        "source": "AHledger item 109222",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 23116",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 191378",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 197747",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 74651",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 72094",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 72103",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 108305",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 171315",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "token": {
+      "status": "fresh",
+      "region": "us",
+      "game": "retail",
+      "price_copper": 3243800000,
+      "observed_at": "2026-12-16T12:37:30+00:00",
+      "fetched_at": "2026-12-16T12:54:08.054437+00:00",
+      "source": "wowtoken.app",
+      "source_url": "https://data.wowtoken.app/v2/current/retail.json"
+    },
+    "vendor_catalog": {
+      "build": "12.1.7.71423",
+      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71423",
+      "fetched_at": "2026-12-16T12:54:08.054437+00:00",
+      "catalog_rows": 176750,
+      "stable_stackable_rows": 24717,
+      "source": "Wago client DB2",
+      "matched_commodities": 10557,
+      "positive_vendor_references": 10241,
+      "commodity_count": 10636,
+      "commodity_scan_at": "2026-12-16T08:22:46+00:00",
+      "status": "reference_only",
+      "live_vendor_verified": false,
+      "below_reference_count": 4
+    },
+    "status": "partial",
+    "daily_brief": {
+      "generated_at": "2026-12-16T12:54:08.054437+00:00",
+      "time_limit_minutes": 15,
+      "session_cap_copper": 10000000,
+      "status": "skip",
+      "tasks": [],
+      "instructions": [
+        "Collect mail from your own completed sales.",
+        "Make no new purchases: no corroborated lot passed today's checks.",
+        "Log off; there is no reason to spend the full 15 minutes."
+      ],
+      "reason": "No current, corroborated vendor-reference lot fits the limits"
+    },
+    "trading_plan": {
+      "generated_at": "2026-12-16T12:54:08.054437+00:00",
+      "policy": {
+        "bankroll_copper": 2000000000,
+        "reserve_copper": 400000000,
+        "session_cap_copper": 400000000,
+        "position_cap_copper": 200000000,
+        "horizon_days": 7,
+        "maximum_hold_hours": 48,
+        "posting_duration_hours": 12,
+        "minimum_lot_profit_copper": 1000000,
+        "maximum_tasks": 3,
+        "auction_cut_bps": 500,
+        "deposit_allowance_unit_copper": 10000
+      },
+      "quote_checks": [],
+      "status": "data_required",
+      "reason": "Collect starting cash/inventory and live whole-lot quotes before buying"
+    },
+    "community": [
+      {
+        "provider": "r/woweconomy",
+        "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
+        "status": "unavailable",
+        "fetched_at": "2026-12-16T12:54:08.054437+00:00",
+        "entries": [],
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "provider": "TSM Blog",
+        "source_url": "https://blog.tradeskillmaster.com/feed/",
+        "status": "unavailable",
+        "fetched_at": "2026-12-16T12:54:08.054437+00:00",
+        "entries": [],
+        "message": "HTTP Error 403: Forbidden"
+      }
+    ]
+  }
 }
