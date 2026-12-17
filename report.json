@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:35:58.543479+00:00",
+  "generated_at": "2026-12-17T16:57:20.220539+00:00",
   "mode": "live",
   "status": "unavailable",
   "feeds": [
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 15889,
-      "source_time": "2026-12-17T06:22:48+00:00",
-      "fetched_at": "2026-12-17T10:35:58.543479+00:00",
-      "sha256": "b83a82c625d985096c7347d550e31de32fec49c6a12b39e0a6c796551cf4d896",
-      "age_hours": 4.22,
+      "row_count": 15891,
+      "source_time": "2026-12-17T12:22:47+00:00",
+      "fetched_at": "2026-12-17T16:57:20.220539+00:00",
+      "sha256": "104c1e0f6ece7524949bc7fdb6f6a2851a3d243f599840c37775dd11b9fa156b",
+      "age_hours": 4.58,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 91,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10631,
-      "source_time": "2026-12-17T05:22:47+00:00",
-      "fetched_at": "2026-12-17T10:35:58.543479+00:00",
-      "sha256": "46fcfdc391111a2088c8b218160da95eac16e284ea990274ba71d7a96ce21dde",
-      "age_hours": 5.22,
+      "row_count": 10632,
+      "source_time": "2026-12-17T11:22:47+00:00",
+      "fetched_at": "2026-12-17T16:57:20.220539+00:00",
+      "sha256": "e60eae621931780f72952e4f5b59ecb739451a051105d547417aa914f46410d0",
+      "age_hours": 5.58,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 165,
@@ -62,9 +62,9 @@
       ],
       "row_count": 29564,
       "source_time": "2026-12-16T08:39:04+00:00",
-      "fetched_at": "2026-12-17T10:35:58.543479+00:00",
+      "fetched_at": "2026-12-17T16:57:20.220539+00:00",
       "sha256": "257b0d691d6e8345bd0b664ba6cfa83c5d66baff3ac9ca7c5098b553f44d0e03",
-      "age_hours": 25.95,
+      "age_hours": 32.3,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
@@ -94,13 +94,13 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 256,
-      "no_regional_match": 0,
-      "weak_demand": 23551,
-      "missing_prices": 3,
+      "no_regional_match": 1,
+      "weak_demand": 23553,
+      "missing_prices": 0,
       "over_unit_cap": 70,
       "insufficient_return": 2640
     },
-    "matching_candidates_before_limit": 0
+    "matching_candidates_before_limit": 3
   },
   "error": "Changed contents for existing region scan timestamp"
 }
