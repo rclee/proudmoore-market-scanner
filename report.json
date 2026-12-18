@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T07:15:36.355596+00:00",
+  "generated_at": "2026-12-18T14:26:09.898603+00:00",
   "mode": "live",
-  "status": "unavailable",
+  "status": "watch_only",
   "feeds": [
     {
       "scope": "realm",
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 15880,
-      "source_time": "2026-12-18T03:22:48+00:00",
-      "fetched_at": "2026-12-18T07:15:36.355596+00:00",
-      "sha256": "01537c9ae2c5a0946d80081ed0e3c17d135ea77d2cb5806ee2e154dc0f8b084f",
-      "age_hours": 3.88,
+      "row_count": 15841,
+      "source_time": "2026-12-18T12:22:48+00:00",
+      "fetched_at": "2026-12-18T14:26:09.898603+00:00",
+      "sha256": "38d2b66765f5c5bb42c38b4b8551df2fc90a0226efaf25d9e64534f8554c60e5",
+      "age_hours": 2.06,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 91,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10624,
-      "source_time": "2026-12-18T02:22:47+00:00",
-      "fetched_at": "2026-12-18T07:15:36.355596+00:00",
-      "sha256": "373db02477a77d434a6c0a185f768274809729bed1d04818efb23a168dc5ba4f",
-      "age_hours": 4.88,
+      "row_count": 10623,
+      "source_time": "2026-12-18T11:22:47+00:00",
+      "fetched_at": "2026-12-18T14:26:09.898603+00:00",
+      "sha256": "382d88380b89523d7d59e88cfc42af00f4505b849ee1d1bfb0a6ae00f276cbde",
+      "age_hours": 3.06,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 165,
@@ -60,18 +60,65 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29564,
-      "source_time": "2026-12-16T08:39:04+00:00",
-      "fetched_at": "2026-12-18T07:15:36.355596+00:00",
-      "sha256": "257b0d691d6e8345bd0b664ba6cfa83c5d66baff3ac9ca7c5098b553f44d0e03",
-      "age_hours": 46.61,
+      "row_count": 29554,
+      "source_time": "2026-12-18T08:45:46+00:00",
+      "fetched_at": "2026-12-18T14:26:09.898603+00:00",
+      "sha256": "39a3e184d06f2f20a5940bbba1e0ab434a00900dd00512af0f48052f9c9f3bfc",
+      "age_hours": 5.67,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
-      "positive_demand_rows": 18132
+      "positive_demand_rows": 18464
     }
   ],
-  "watchlist": [],
+  "watchlist": [
+    {
+      "item_id": 18640,
+      "name": "Happy Fun Rock",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-18T11:22:47+00:00",
+      "regional_source_time": "2026-12-18T08:45:46+00:00",
+      "observed_buy_copper": 90000,
+      "research_max_buy_copper": 93197,
+      "conservative_resale_copper": 128250,
+      "projected_profit_copper": 21837,
+      "return_bps": 2426,
+      "regional_sale_rate": "0.197",
+      "regional_sold_per_day": "281.119",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    },
+    {
+      "item_id": 212292,
+      "name": "Vicious Flask of Honor",
+      "scope": "commodities",
+      "market": "US commodities",
+      "source_time": "2026-12-18T11:22:47+00:00",
+      "regional_source_time": "2026-12-18T08:45:46+00:00",
+      "observed_buy_copper": 20000,
+      "research_max_buy_copper": 27291,
+      "conservative_resale_copper": 45000,
+      "projected_profit_copper": 12750,
+      "return_bps": 6375,
+      "regional_sale_rate": "0.185",
+      "regional_sold_per_day": "192.4",
+      "status": "watch_only",
+      "recommended_quantity": 0,
+      "blockers": [
+        "Current listing price and available quantity not verified",
+        "No verified whitelist or inventory balance",
+        "Regional demand estimate; Proudmoore sell-through unproven",
+        "7\u201314 day market validation not completed"
+      ]
+    }
+  ],
   "actionable_buy_count": 0,
   "config": {
     "region": "us",
@@ -94,13 +141,172 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 256,
-      "no_regional_match": 16,
-      "weak_demand": 23519,
-      "missing_prices": 4,
-      "over_unit_cap": 55,
-      "insufficient_return": 2651
+      "no_regional_match": 1,
+      "weak_demand": 23588,
+      "missing_prices": 3,
+      "over_unit_cap": 35,
+      "insufficient_return": 2579
     },
-    "matching_candidates_before_limit": 3
+    "matching_candidates_before_limit": 2
   },
-  "error": "Changed contents for existing region scan timestamp"
+  "history": {
+    "new_scans": 3,
+    "retained_scans": 174,
+    "retained_observations": 688,
+    "first_observation": "2026-11-13T15:21:19+00:00",
+    "last_observation": "2026-12-18T11:22:47+00:00",
+    "coverage": "Shortlisted observations only; not complete market or sales history"
+  },
+  "enrichment": {
+    "generated_at": "2026-12-18T14:26:11.446967+00:00",
+    "commodity_details": [],
+    "vendor_candidates": [
+      {
+        "item_id": 245840,
+        "name": "Three of Void",
+        "reference_vendor_copper": 20000,
+        "snapshot_buy_copper": 8800,
+        "spread_per_unit_copper": 11200,
+        "source_time": "2026-12-18T11:22:47+00:00",
+        "build": "12.1.7.71535",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 221757,
+        "name": "Gloomfathom Hide",
+        "reference_vendor_copper": 20000,
+        "snapshot_buy_copper": 15000,
+        "spread_per_unit_copper": 5000,
+        "source_time": "2026-12-18T11:22:47+00:00",
+        "build": "12.1.7.71535",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 154899,
+        "name": "Thick Paleo Steak",
+        "reference_vendor_copper": 625,
+        "snapshot_buy_copper": 300,
+        "spread_per_unit_copper": 325,
+        "source_time": "2026-12-18T11:22:47+00:00",
+        "build": "12.1.7.71535",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      },
+      {
+        "item_id": 179314,
+        "name": "Creeping Crawler Meat",
+        "reference_vendor_copper": 625,
+        "snapshot_buy_copper": 500,
+        "spread_per_unit_copper": 125,
+        "source_time": "2026-12-18T11:22:47+00:00",
+        "build": "12.1.7.71535",
+        "status": "reference_only",
+        "recommended_quantity": 0
+      }
+    ],
+    "errors": [
+      {
+        "source": "AHledger item 245840",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 221757",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 154899",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 179314",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 18640",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "AHledger item 212292",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "token": {
+      "status": "fresh",
+      "region": "us",
+      "game": "retail",
+      "price_copper": 3359000000,
+      "observed_at": "2026-12-18T14:17:30+00:00",
+      "fetched_at": "2026-12-18T14:26:11.446967+00:00",
+      "source": "wowtoken.app",
+      "source_url": "https://data.wowtoken.app/v2/current/retail.json"
+    },
+    "vendor_catalog": {
+      "build": "12.1.7.71535",
+      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71535",
+      "fetched_at": "2026-12-18T14:26:11.446967+00:00",
+      "catalog_rows": 176750,
+      "stable_stackable_rows": 24717,
+      "source": "Wago client DB2",
+      "matched_commodities": 10545,
+      "positive_vendor_references": 10229,
+      "commodity_count": 10623,
+      "commodity_scan_at": "2026-12-18T11:22:47+00:00",
+      "status": "reference_only",
+      "live_vendor_verified": false,
+      "below_reference_count": 4
+    },
+    "status": "partial",
+    "daily_brief": {
+      "generated_at": "2026-12-18T14:26:11.446967+00:00",
+      "time_limit_minutes": 15,
+      "session_cap_copper": 10000000,
+      "status": "skip",
+      "tasks": [],
+      "instructions": [
+        "Collect mail from your own completed sales.",
+        "Make no new purchases: no corroborated lot passed today's checks.",
+        "Log off; there is no reason to spend the full 15 minutes."
+      ],
+      "reason": "No current, corroborated vendor-reference lot fits the limits"
+    },
+    "trading_plan": {
+      "generated_at": "2026-12-18T14:26:11.446967+00:00",
+      "policy": {
+        "bankroll_copper": 2000000000,
+        "reserve_copper": 400000000,
+        "session_cap_copper": 400000000,
+        "position_cap_copper": 200000000,
+        "horizon_days": 7,
+        "maximum_hold_hours": 48,
+        "posting_duration_hours": 12,
+        "minimum_lot_profit_copper": 1000000,
+        "maximum_tasks": 3,
+        "auction_cut_bps": 500,
+        "deposit_allowance_unit_copper": 10000
+      },
+      "quote_checks": [],
+      "status": "data_required",
+      "reason": "Collect starting cash/inventory and live whole-lot quotes before buying"
+    },
+    "community": [
+      {
+        "provider": "r/woweconomy",
+        "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
+        "status": "unavailable",
+        "fetched_at": "2026-12-18T14:26:11.446967+00:00",
+        "entries": [],
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "provider": "TSM Blog",
+        "source_url": "https://blog.tradeskillmaster.com/feed/",
+        "status": "unavailable",
+        "fetched_at": "2026-12-18T14:26:11.446967+00:00",
+        "entries": [],
+        "message": "HTTP Error 403: Forbidden"
+      }
+    ]
+  }
 }
