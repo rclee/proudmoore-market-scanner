@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:38:47.428211+00:00",
+  "generated_at": "2026-12-19T14:41:55.910251+00:00",
   "mode": "live",
-  "status": "watch_only",
+  "status": "unavailable",
   "feeds": [
     {
       "scope": "realm",
@@ -15,11 +15,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 16051,
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "fetched_at": "2026-12-19T08:38:47.428211+00:00",
-      "sha256": "d46ce7401acddabfcd28805d7332ef44b7304d2634728aace0140a1f8c615440",
-      "age_hours": 2.46,
+      "row_count": 16054,
+      "source_time": "2026-12-19T12:10:58+00:00",
+      "fetched_at": "2026-12-19T14:41:55.910251+00:00",
+      "sha256": "4342dd38b0e2a4d9420bf82eab45b08cb90fb2378c1c1125e131bd7ba3a5e44c",
+      "age_hours": 2.52,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 91,
@@ -37,11 +37,11 @@
         "historical",
         "updatedAt"
       ],
-      "row_count": 10624,
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "fetched_at": "2026-12-19T08:38:47.428211+00:00",
-      "sha256": "7cd0591623cc75404b118205f150f6790879eea40814268ea5ca2011475ea576",
-      "age_hours": 2.46,
+      "row_count": 10625,
+      "source_time": "2026-12-19T12:10:58+00:00",
+      "fetched_at": "2026-12-19T14:41:55.910251+00:00",
+      "sha256": "7d1f321a503e956f75efac3f4a97232072ccbfa1b2ce992d32fe0ba3354a3df4",
+      "age_hours": 2.52,
       "fresh": true,
       "demand_fields_present": false,
       "unnamed_rows": 165,
@@ -60,111 +60,18 @@
         "soldPerDay",
         "updatedAt"
       ],
-      "row_count": 29554,
+      "row_count": 29556,
       "source_time": "2026-12-18T08:45:46+00:00",
-      "fetched_at": "2026-12-19T08:38:47.428211+00:00",
-      "sha256": "39a3e184d06f2f20a5940bbba1e0ab434a00900dd00512af0f48052f9c9f3bfc",
-      "age_hours": 23.88,
+      "fetched_at": "2026-12-19T14:41:55.910251+00:00",
+      "sha256": "e1b00c502b0e282f696617c680b05285ff17f3de4c2d61fe1397a9351866a385",
+      "age_hours": 29.94,
       "fresh": true,
       "demand_fields_present": true,
       "unnamed_rows": 278,
-      "positive_demand_rows": 18464
+      "positive_demand_rows": 15868
     }
   ],
-  "watchlist": [
-    {
-      "item_id": 22572,
-      "name": "Mote of Air",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "regional_source_time": "2026-12-18T08:45:46+00:00",
-      "observed_buy_copper": 150000,
-      "research_max_buy_copper": 205416,
-      "conservative_resale_copper": 270000,
-      "projected_profit_copper": 96500,
-      "return_bps": 6433,
-      "regional_sale_rate": "0.137",
-      "regional_sold_per_day": "143.302",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 22576,
-      "name": "Mote of Mana",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "regional_source_time": "2026-12-18T08:45:46+00:00",
-      "observed_buy_copper": 102000,
-      "research_max_buy_copper": 160929,
-      "conservative_resale_copper": 213806,
-      "projected_profit_copper": 91115,
-      "return_bps": 8932,
-      "regional_sale_rate": "0.387",
-      "regional_sold_per_day": "445.437",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 193255,
-      "name": "Pristine Vorquin Horn",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "regional_source_time": "2026-12-18T08:45:46+00:00",
-      "observed_buy_copper": 200,
-      "research_max_buy_copper": 39047,
-      "conservative_resale_copper": 59850,
-      "projected_profit_copper": 46657,
-      "return_bps": 2332850,
-      "regional_sale_rate": "0.193",
-      "regional_sold_per_day": "385.035",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    },
-    {
-      "item_id": 197745,
-      "name": "Basilisk Eggs",
-      "scope": "commodities",
-      "market": "US commodities",
-      "source_time": "2026-12-19T06:10:57+00:00",
-      "regional_source_time": "2026-12-18T08:45:46+00:00",
-      "observed_buy_copper": 200,
-      "research_max_buy_copper": 5103,
-      "conservative_resale_copper": 16973,
-      "projected_profit_copper": 5924,
-      "return_bps": 296200,
-      "regional_sale_rate": "0.202",
-      "regional_sold_per_day": "94.132",
-      "status": "watch_only",
-      "recommended_quantity": 0,
-      "blockers": [
-        "Current listing price and available quantity not verified",
-        "No verified whitelist or inventory balance",
-        "Regional demand estimate; Proudmoore sell-through unproven",
-        "7\u201314 day market validation not completed"
-      ]
-    }
-  ],
+  "watchlist": [],
   "actionable_buy_count": 0,
   "config": {
     "region": "us",
@@ -187,119 +94,13 @@
   "filters": {
     "filtered_out": {
       "unnamed_item": 256,
-      "no_regional_match": 10,
-      "weak_demand": 23790,
-      "missing_prices": 7,
-      "over_unit_cap": 34,
-      "insufficient_return": 2574
+      "no_regional_match": 1,
+      "weak_demand": 23737,
+      "missing_prices": 1,
+      "over_unit_cap": 50,
+      "insufficient_return": 2629
     },
-    "matching_candidates_before_limit": 4
+    "matching_candidates_before_limit": 5
   },
-  "history": {
-    "new_scans": 2,
-    "retained_scans": 176,
-    "retained_observations": 648,
-    "first_observation": "2026-11-14T10:22:04+00:00",
-    "last_observation": "2026-12-19T06:10:57+00:00",
-    "coverage": "Shortlisted observations only; not complete market or sales history"
-  },
-  "enrichment": {
-    "generated_at": "2026-12-19T08:38:48.739355+00:00",
-    "commodity_details": [],
-    "vendor_candidates": [],
-    "errors": [
-      {
-        "source": "AHledger item 22572",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 22576",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 193255",
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "AHledger item 197745",
-        "message": "HTTP Error 404: Not Found"
-      }
-    ],
-    "token": {
-      "status": "fresh",
-      "region": "us",
-      "game": "retail",
-      "price_copper": 3421020000,
-      "observed_at": "2026-12-19T08:37:30+00:00",
-      "fetched_at": "2026-12-19T08:38:48.739355+00:00",
-      "source": "wowtoken.app",
-      "source_url": "https://data.wowtoken.app/v2/current/retail.json"
-    },
-    "vendor_catalog": {
-      "build": "12.1.7.71586",
-      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71586",
-      "fetched_at": "2026-12-19T02:42:27.316439+00:00",
-      "catalog_rows": 176750,
-      "stable_stackable_rows": 24717,
-      "source": "Wago client DB2",
-      "matched_commodities": 10547,
-      "positive_vendor_references": 10230,
-      "commodity_count": 10624,
-      "commodity_scan_at": "2026-12-19T06:10:57+00:00",
-      "status": "reference_only",
-      "live_vendor_verified": false,
-      "below_reference_count": 0
-    },
-    "status": "partial",
-    "daily_brief": {
-      "generated_at": "2026-12-19T08:38:48.739355+00:00",
-      "time_limit_minutes": 15,
-      "session_cap_copper": 10000000,
-      "status": "skip",
-      "tasks": [],
-      "instructions": [
-        "Collect mail from your own completed sales.",
-        "Make no new purchases: no corroborated lot passed today's checks.",
-        "Log off; there is no reason to spend the full 15 minutes."
-      ],
-      "reason": "No current, corroborated vendor-reference lot fits the limits"
-    },
-    "trading_plan": {
-      "generated_at": "2026-12-19T08:38:48.739355+00:00",
-      "policy": {
-        "bankroll_copper": 2000000000,
-        "reserve_copper": 400000000,
-        "session_cap_copper": 400000000,
-        "position_cap_copper": 200000000,
-        "horizon_days": 7,
-        "maximum_hold_hours": 48,
-        "posting_duration_hours": 12,
-        "minimum_lot_profit_copper": 1000000,
-        "maximum_tasks": 3,
-        "auction_cut_bps": 500,
-        "deposit_allowance_unit_copper": 10000
-      },
-      "quote_checks": [],
-      "status": "data_required",
-      "reason": "Collect starting cash/inventory and live whole-lot quotes before buying"
-    },
-    "community": [
-      {
-        "provider": "r/woweconomy",
-        "source_url": "https://www.reddit.com/r/woweconomy/new/.rss",
-        "status": "unavailable",
-        "fetched_at": "2026-12-19T08:38:48.739355+00:00",
-        "entries": [],
-        "message": "HTTP Error 404: Not Found"
-      },
-      {
-        "provider": "TSM Blog",
-        "source_url": "https://blog.tradeskillmaster.com/feed/",
-        "status": "unavailable",
-        "fetched_at": "2026-12-19T08:38:48.739355+00:00",
-        "entries": [],
-        "message": "HTTP Error 403: Forbidden"
-      }
-    ]
-  }
+  "error": "Changed contents for existing region scan timestamp"
 }
